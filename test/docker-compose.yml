@@ -1,0 +1,37 @@
+name: posewear
+
+services:
+  posewear:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: posewear:local
+    # 生产：AList 本地数据源 + 在线数据源混合
+    #   默认读 test/.env.production
+    # 公开：全部走在线数据源
+    #   POSEWEAR_ENV_FILE=.env.public docker compose up -d --build
+    env_file:
+      - ${POSEWEAR_ENV_FILE:-.env.production}
+    # 宿主机若用了 fake-IP 代理（198.18.0.0/16），容器的默认 DNS 会把域名解析成假 IP；
+    # 固定公共 DNS 让容器走真实地址。
+    dns:
+      - 1.1.1.1
+      - 8.8.8.8
+    ports:
+      - "${POSEWEAR_PORT:-8787}:8787"
+    restart: unless-stopped
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    networks:
+      default: {}
+    # 默认桥接网络，容器内 0.0.0.0:8787 对外发布。
+    # 想让补标数据可以在宿主机直接改，取消注释（相对路径，不用匿名卷）：
+    # volumes:
+    #   - ../data:/app/data:ro
+
+networks:
+  default:
+    # 固定网段，便于把宿主机上的 SSH 隧道绑到网关地址给容器用（见 test/README.md）
+    ipam:
+      config:
+        - subnet: ${POSEWEAR_SUBNET:-172.30.0.0/24}

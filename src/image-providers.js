@@ -192,7 +192,8 @@ window.PoseWearImageProviders = (() => {
       form.set('size', pixels(width) + 'x' + pixels(height));
     }
     images.forEach((image, i) => form.append('image[]', image, 'reference-' + (i + 1) + '.jpg'));
-    const reply = await fetch('/api/local/generate', { method: 'POST', headers: { 'x-posewear-local': '1' }, body: form, signal });
+    const engineUrl = (window.PoseWearCatalog?.readLS?.('wbCfg') || {}).engineUrl || '';
+    const reply = await fetch('/api/local/generate', { method: 'POST', headers: { 'x-posewear-local': '1', ...(engineUrl ? { 'x-posewear-engine-url': engineUrl } : {}) }, body: form, signal });
     if (!reply.ok) throw Error(await reply.text());
     return { blob: await reply.blob() };
   }

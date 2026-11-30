@@ -8,6 +8,8 @@ node_modules/
 .wrangler/
 .dev.vars
 .env*
+!test/.env.public
+!test/.env.example
 __pycache__/
 *.pyc
 # 测试输出

@@ -65,11 +65,13 @@
           <section>
             <h2>服饰</h2>
             <button type="button" data-tab="costume"><span>服装</span><i class="nav-count" id="nCos"><b data-stat="cos" data-n="1407">0</b></i></button>
+            <button type="button" data-tab="outfit"><span>服装集</span><i class="nav-count" id="nOut"><b data-stat="outfit" data-n="39">0</b></i></button>
             <button type="button" data-tab="anime"><span>动画服装</span><i class="nav-count" id="nAni"><b data-stat="ani" data-n="1760">0</b></i></button>
             <button type="button" data-tab="dyn"><span>历代服饰</span><i class="nav-count" id="nDyn"><b data-stat="dyn" data-n="57">0</b></i></button>
           </section>
           <section>
             <h2>环境与物件</h2>
+            <button type="button" data-tab="cinematic"><span>摄影</span><i class="nav-count" id="nCin"><b data-stat="cinematic" data-n="110">0</b></i></button>
             <button type="button" data-tab="scene"><span>场景</span><i class="nav-count" id="nSce"><b data-stat="scene" data-n="64">0</b></i></button>
             <button type="button" data-tab="light"><span>光影</span><i class="nav-count" id="nLig"><b data-stat="light" data-n="50">0</b></i></button>
             <button type="button" data-tab="prop"><span>道具</span><i class="nav-count" id="nPro"><b data-stat="prop" data-n="32">0</b></i></button>
@@ -173,6 +175,21 @@
             <span>深色</span>
           </button>
         </div>
+      </details>
+
+      <details id="updateMenu" class="shell-menu" name="header-popover">
+        <summary class="icon" aria-label="数据源更新" title="数据源更新">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.5 12a8.5 8.5 0 1 1-2.5-6M20.5 4.5V10h-5.5"/>
+          </svg>
+        </summary>
+        <section class="shell-pop notice-pop upd-pop" aria-label="数据源更新">
+          <h2>数据源</h2>
+          <p id="updHint">比对本地快照与上游仓库的最新提交。</p>
+          <button id="updCheck" class="sm" type="button">检测上游更新</button>
+          <div id="updList" class="upd-list" hidden></div>
+          <p id="updTime" class="upd-time" hidden></p>
+        </section>
       </details>
 
       <details id="noticeMenu" class="shell-menu" name="header-popover">
@@ -281,6 +298,8 @@
             </div>
             <div class="persons" id="wbPersons"></div>
             <button class="empty0" id="wbPortraitPick" data-pick="portrait"><span><b>选择人物</b></span></button>
+            <div class="step-libs" id="wbLibPerson" role="group" aria-label="人物素材"></div>
+            <p class="step-hint">人像自带脸、发型、肤色；再选发型库，会按发型图覆盖人像的发型。</p>
             <details id="wbChar">
               <summary>模特类型</summary>
               <div class="chips" id="wbChars"></div>
@@ -297,6 +316,7 @@
               <label class="lnk upload-link" tabindex="0" role="button" title="上传服装图" aria-label="上传服装图">上传<input type="file" id="wbGFile" accept="image/*" multiple hidden></label>
             </div>
             <div class="slot" id="wbG"></div>
+            <div class="step-libs" id="wbLibGarment" role="group" aria-label="服装素材"></div>
           </section>
 
           <section class="step" data-s="3" aria-labelledby="s3T">
@@ -307,6 +327,7 @@
               <button class="lnk pick-more" data-pick="pose" hidden>从库中选</button>
             </div>
             <div class="slot" id="wbPo"></div>
+            <div class="step-libs" id="wbLibPose" role="group" aria-label="姿势素材"></div>
             <div class="row r3">
               <button class="sm ghost" id="wbAllAng" hidden>全部角度</button>
               <span class="sp"></span>
@@ -317,6 +338,7 @@
             </div>
           </section>
         </div>
+
 
         <details class="material-extras" id="wbOther">
           <summary>
@@ -492,6 +514,7 @@
         <button type="button" id="pkFavOnly" class="chip" aria-pressed="false" hidden>仅看收藏</button>
         <div class="pk-cats" id="pkCats" role="group" aria-label="分类筛选"></div>
       </div>
+      <div class="pk-filters" id="pkFilters" role="group" aria-label="筛选" hidden></div>
       <div class="pk-g" id="pkG"></div>
     </div>
   </div>
@@ -518,6 +541,7 @@
         </details>
         <p class="fine" id="cfHelp"></p>
         <label class="fld" id="cfCheckpointW" hidden>本机模型<select id="cfCheckpoint"></select></label>
+        <label class="fld" id="cfEngineW" hidden>ComfyUI 地址<input id="cfEngineUrl" list="cfEngines" placeholder="http://127.0.0.1:8188" value="" spellcheck="false"><datalist id="cfEngines"><option value="http://127.0.0.1:8188"></datalist></label>
 
         <div class="grp">连接</div>
         <label class="fld">Base URL<input id="cfBase" placeholder="https://api.openai.com" spellcheck="false"></label>
@@ -945,5 +969,6 @@
   <script src="board-export.js" defer></script>
   <script src="studio.js" defer></script>
   <script src="history.js" defer></script>
+  <script src="updates.js" defer></script>
 </body>
 </html>

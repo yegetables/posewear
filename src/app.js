@@ -15,6 +15,7 @@
     pose: 'poses.json',
     depth: 'depths.json',
     costume: 'costumes.json',
+    outfit: 'outfits.json',
     anime: 'anime.json',
     portrait: 'portraits.json',
     expr: 'expressions.json',
@@ -24,6 +25,7 @@
     light: 'lights.json',
     prop: 'props.json',
     furn: 'furniture.json',
+    cinematic: 'cinematics.json',
   };
 
   const params = new URLSearchParams(location.search);
@@ -68,7 +70,16 @@
           it.type = type;
           it.k = PFX[type] + it.id;
           it.ord = index;
-          if (it.angles) it.ai = st.ang[it.k] || 0;
+          // Single-image collections sometimes ship an empty angles array; treat
+          // them as plain items so thumbnails and card rendering keep working.
+          if (Array.isArray(it.angles) && !it.angles.length) delete it.angles;
+          if (it.angles) {
+            const saved = st.ang[it.k];
+            // Outfit sheets start with the flat design board; the first try-on
+            // photo is the better reference, so prefer it unless the user chose.
+            const fallback = type === 'outfit' && it.angles.length > 1 ? 1 : 0;
+            it.ai = Math.min(Number.isInteger(saved) ? saved : fallback, it.angles.length - 1);
+          }
           ITEMS[it.k] = it;
         });
         DATA[type] = list;
@@ -104,10 +115,10 @@
   }
 
   const needKeys = keys => Promise.all([...new Set(keys.map(k => KT[k[0]]).filter(Boolean))].map(load));
-  const ath = url => (url.startsWith('http') ? url : AH + url);
+  const ath = url => (url.startsWith('http') || url.startsWith('/lan/') ? url : AH + url);
   const thumb = it => ath(it.angles ? it.angles[it.ai].t : it.t);
   const big = it => (it.angles ? it.angles[it.ai].i : (innerWidth * (devicePixelRatio || 1) > 1500 ? it.i : it.m));
-  const orig = it => (it.ext ? '' : ((AH || '/') + (it.angles ? it.angles[it.ai].o : it.o)));
+  const orig = it => { if (it.ext) return ''; const p = it.angles ? it.angles[it.ai].o : it.o; return p && p.startsWith('/lan/') ? p : (AH || '/') + p; };
 
   function prompt(it, lang) {
     const angle = it.angles?.[it.ai];
@@ -221,6 +232,7 @@
 
   function val(it, key) {
     if (key === 'ang') return it.angles.map(a => a.zh);
+    if (key === 'gender') return it.gender ? [{ F: '女', M: '男', U: '通用' }[it.gender] || it.gender] : [];
     if (key === 'type') return [TL(it)];
     if (key === 'col') {
       if (!it.kw) return [];
@@ -238,6 +250,7 @@
       }
       return it._i;
     }
+    if (Array.isArray(it[key])) return it[key];
     return it[key] ? [it[key]] : [];
   }
 
@@ -1317,7 +1330,10 @@
       $('#studio').hidden = false;
       $('#histSec').hidden = true;
       scrollTo({ top: 0 });
-      window.WB?.show();
+      const picked = visibleSelection();
+      const sig = picked.map(it => it.k).join('|');
+      if (picked.length && window.WB?.importTray) window.WB.importTray(picked, sig).then(() => window.WB.show());
+      else window.WB?.show();
       return;
     }
 
@@ -2359,6 +2375,7 @@
     prompt,
     toast,
     esc,
+    val,
     setTab: navigate,
     st,
     copy,

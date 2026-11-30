@@ -43,6 +43,20 @@
       keywords: 'costume outfit dress 服装 穿搭 衣装',
     },
     {
+      id: 'outfit',
+      prefix: 'o:',
+      label: '服装集',
+      title: '原创服装设计',
+      file: 'outfits.json',
+      statKey: 'outfit',
+      slot: 'garment',
+      roleEn: 'Outfit design',
+      accent: '#a58f7a',
+      filters: [['cat', '作者'], ['style', '风格']],
+      suggestions: ['街头', '辣妹', '泳装', '学院', '赛博'],
+      keywords: 'outfit design lookbook 服装 设计 穿搭 原创 衣装',
+    },
+    {
       id: 'anime',
       prefix: 'a:',
       label: '动画服装',
@@ -64,7 +78,7 @@
       statKey: 'por',
       slot: 'portrait',
       accent: '#c49a82',
-      filters: [['sec', '类型'], ['len', '发长'], ['st', '发型']],
+      filters: [['sec', '类型'], ['len', '发长'], ['bang', '刘海'], ['form', '外形'], ['up', '束发'], ['col', '发色']],
       suggestions: ['短发', '波波', '狼尾', '刘海', '卷', '奶茶', '黑发', '正脸'],
       keywords: 'portrait face model 人像 人物',
     },
@@ -91,7 +105,7 @@
       slot: 'extra',
       roleEn: 'Hairstyle',
       accent: '#968071',
-      filters: [['cat', '分类']],
+      filters: [['len', '发长'], ['bang', '刘海'], ['form', '外形'], ['up', '束发'], ['col', '发色']],
       suggestions: ['长发', '双马尾', '刘海', '发饰', '瞳色'],
       keywords: 'hairstyle hair 发型 髪型',
     },
@@ -104,7 +118,7 @@
       statKey: 'dyn',
       slot: 'garment',
       accent: '#ab7870',
-      filters: [['era', '朝代'], ['ang', '角度']],
+      filters: [['era', '朝代'], ['gender', '性别'], ['ang', '角度']],
       suggestions: ['唐', '宋', '明', '曲裾', '齐胸'],
       keywords: 'dynasty historical hanfu 历代 汉服 時代衣装',
     },
@@ -118,7 +132,7 @@
       slot: 'extra',
       roleEn: 'Scene',
       accent: '#88a48a',
-      filters: [['cat', '分类'], ['ang', '机位']],
+      filters: [['cat', '分类'], ['line', '场景线'], ['ang', '机位']],
       suggestions: ['客厅', '庭院', '街道', '海岸'],
       keywords: 'scene background 场景 背景',
     },
@@ -132,7 +146,7 @@
       slot: 'extra',
       roleEn: 'Lighting',
       accent: '#a2b6bf',
-      filters: [['cat', '分类'], ['ang', '机位']],
+      filters: [['cat', '分类'], ['line', '光线类型'], ['ang', '机位']],
       suggestions: ['伦勃朗', '窗光', '黄昏', '夜景'],
       keywords: 'lighting light 光影 布光 照明',
     },
@@ -163,6 +177,20 @@
       filters: [['cat', '分类'], ['ang', '视角']],
       suggestions: ['餐椅', '沙发', '造型台', '床榻'],
       keywords: 'furniture 家具',
+    },
+    {
+      id: 'cinematic',
+      prefix: 'c:',
+      label: '摄影',
+      title: '摄影与运镜',
+      file: 'cinematics.json',
+      statKey: 'cinematic',
+      slot: 'extra',
+      roleEn: 'Cinematic',
+      accent: '#b08a68',
+      filters: [['cat', '分类']],
+      suggestions: ['特写', '低角度', '窗光', '霓虹', '胶片'],
+      keywords: 'cinematic camera framing lighting palette 运镜 摄影 镜头 调色',
     },
   ];
 
@@ -198,6 +226,28 @@
   );
   const GARMENT_TYPES = COLLECTIONS.filter(c => c.slot === 'garment').map(c => c.id);
   const OTHER_TYPES = COLLECTIONS.filter(c => c.slot === 'expr' || c.slot === 'extra').map(c => c.id);
+
+  // Studio-side grouping: one "职能" per job the user is doing, not per data source.
+  // Every picker opened from a step lists the collections that feed that job.
+  const PICK_GROUPS = {
+    person: { title: '选择人物', hint: '人像 · 表情 · 发型', types: ['portrait', 'expr', 'hair'] },
+    garment: { title: '选择服装', hint: '服装 · 服装集 · 动画服装 · 历代服饰', types: ['costume', 'outfit', 'anime', 'dyn'] },
+    scene: { title: '选择场景与氛围', hint: '场景 · 光影 · 道具 · 家具', types: ['scene', 'light', 'prop', 'furn'] },
+    lens: { title: '选择画面语言', hint: '摄影（取景 · 角度 · 焦距 · 调色）', types: ['cinematic'] },
+  };
+  const GROUP_OF = {
+    portrait: 'person', expr: 'person', hair: 'person',
+    costume: 'garment', outfit: 'garment', anime: 'garment', dyn: 'garment',
+    scene: 'scene', light: 'scene', prop: 'scene', furn: 'scene',
+    cinematic: 'lens',
+  };
+  const pickGroup = type => PICK_GROUPS[GROUP_OF[type]] || null;
+  const SLOT_GROUPS = [
+    { id: 'person', label: '人物', note: '参考人物、表情、发型' },
+    { id: 'garment', label: '服装', note: '写实、设计集、动画、历代' },
+    { id: 'scene', label: '场景与氛围', note: '环境、布光、道具、家具' },
+    { id: 'lens', label: '镜头与画面', note: '取景、角度、焦距、色调' },
+  ];
   const MATERIAL_ROLES = Object.fromEntries(
     COLLECTIONS.filter(c => c.slot === 'extra').map(c => [c.id, [c.label, c.roleEn]])
   );
@@ -270,6 +320,10 @@
     STUDIO_SLOT,
     GARMENT_TYPES,
     OTHER_TYPES,
+    PICK_GROUPS,
+    GROUP_OF,
+    SLOT_GROUPS,
+    pickGroup,
     MATERIAL_ROLES,
     COLS,
     COL_SWATCH,

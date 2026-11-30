@@ -31,6 +31,83 @@
 
 ---
 
+## 这是「素材源增强」改造分支
+
+本仓库基于 [atuizz/posewear](https://github.com/atuizz/posewear)（MIT），目标是把它从「一个公开图库的前端」改造成**可以接自己素材库的部署服务**：保留原有的 12 个公开库，同时允许用环境变量把其中一部分换成自己的本地素材源（AList / OpenList），并额外挂上两个原版没有的库。
+
+### 相对原版的改动
+
+| 改动 | 说明 |
+| --- | --- |
+| **可插拔素材源** | `POSEWEAR_LAN_BASE` + `POSEWEAR_LAN_COLLECTIONS` 指定哪些库从 AList/OpenList 读；未启用的库继续走官方公开目录与 CDN。公开部署把 `POSEWEAR_LAN_COLLECTIONS` 留空即为原版行为。 |
+| **两个新增库** | `摄影与运镜`（110 条：取景/机位/焦距/光圈/布光/调色/纹理/风格/艺术家）与 `原创服装集`（39 套 / 126 张：设计板 + 试穿图 + 分栏提示词，按作者与风格分类）。 |
+| **字段与筛选增强** | 人像/发型库增加 刘海、外形、束发、发色；场景库增加场景线，光影库增加光线类型，历代服饰增加性别；服装库从分类名回填颜色。补标结果单独存在 `data/style-overrides.json`，删掉即回滚。 |
+| **工作台按职能分组** | 左侧按「人物 / 服装 / 姿势」三步挂载对应素材库入口；选择器内提供与首页一致的全量筛选（不再只有首页能筛）。 |
+| **ComfyUI 地址可配置** | 设置里可直接填任意可达的 ComfyUI 地址（`http(s)://host:port`），不再限制本机回环，配合 `POSEWEAR_DEFAULT_ENGINE` 给默认值。 |
+| **数据源面板** | 右上角「数据源」列出每个库的来源站点、来源项目、作者/版权、条目数、本地快照时间，可展开查看详情；并提供「检测更新」对比上游仓库最新提交。 |
+| **MCP 服务** | 部署后站点自带 `POST /mcp`（Streamable HTTP MCP），任何 agent 都能把它当工具用：列库、搜索、取详情、拼参考简报。 |
+| **容器化** | 提供 `Dockerfile` 与 `test/docker-compose.yml`、两套 env 示例，一条命令起服务。 |
+
+### 部署
+
+**Docker Compose（推荐）**
+
+```bash
+cd test
+cp .env.public .env            # 全在线模式；要接自己的 AList 则改这个文件
+docker compose --env-file .env up -d --build
+# 打开 http://<你的局域网 IP>:8787/
+```
+
+**Docker**
+
+```bash
+docker build -t posewear .
+docker run -d --name posewear -p 8787:8787 --env-file test/.env.public posewear
+```
+
+**直接跑 Node（22.12+）**
+
+```bash
+npm ci --omit=dev    # 预览服务本身零运行时依赖，这一步可选
+POSEWEAR_BIND=0.0.0.0 npm start
+```
+
+### 环境变量
+
+| 变量 | 默认 | 作用 |
+| --- | --- | --- |
+| `PORT` | `8787` | 监听端口 |
+| `POSEWEAR_BIND` | `127.0.0.1` | 绑定地址；局域网访问填 `0.0.0.0` |
+| `POSEWEAR_HOSTS` | `127.0.0.1,localhost` | 允许的 Host；`*` 表示不校验（反代/局域网需要） |
+| `POSEWEAR_MEDIA_URL` | 官方 CDN | 公开库图片前缀；`-` 表示同源相对路径 |
+| `POSEWEAR_LAN_BASE` | 空 | AList/OpenList 站点根地址 |
+| `POSEWEAR_LAN_COLLECTIONS` | 空 | 从 AList 读的集合，逗号分隔：`costume,portrait,hair,pose,cinematic,outfit`；留空=全部在线 |
+| `POSEWEAR_LAN_PASS` | 空 | AList 目录密码（如果有） |
+| `POSEWEAR_LAN_TTL` | `21600` | 局域网目录缓存秒数 |
+| `POSEWEAR_LOCAL_ENGINE` | 空 | 设为 `comfyui` 时启用本机引擎卡片 |
+| `POSEWEAR_DEFAULT_ENGINE` | 空 | ComfyUI 地址默认值，例 `http://192.168.1.10:8188` |
+| `POSEWEAR_ENGINE_ALLOW` | `*` | 允许的引擎地址白名单（逗号分隔 host[:port]） |
+| `POSEWEAR_COMFY_WORKFLOW` | 空 | 多参考图用的 API 工作流 JSON 路径 |
+
+`test/.env.public` 是「与原版一致、全在线」的模板；`test/.env.production` 是本项目作者自用的示例（含 AList 与内网地址），**不要直接用于公开部署**。
+
+### 素材来源与致谢
+
+站内素材与数据结构来自下列项目，版权归各自作者：
+
+- [atuizz/posewear](https://github.com/atuizz/posewear) — 本项目上游，界面、工作台、提示词组织方式均来自它（MIT）
+- [wangweihong/comfyui-pose-gallery](https://github.com/wangweihong/comfyui-pose-gallery) · [comfyui-costume-gallery](https://github.com/wangweihong/comfyui-costume-gallery) · [comfyui-portrait-gallery](https://github.com/wangweihong/comfyui-portrait-gallery) · [comfyui-hairstyle-gallery](https://github.com/wangweihong/comfyui-hairstyle-gallery) · [comfyui-cinematic-gallery](https://github.com/wangweihong/comfyui-cinematic-gallery) — 姿势/服装/人像/发型/摄影五个图库及其 `*-zh.json` 目录格式
+- [sleepy-zone/ai-ref-library-cn](https://github.com/sleepy-zone/ai-ref-library-cn) · [sleepy-zone/char-db-cn](https://github.com/sleepy-zone/char-db-cn) — 姿势/人像素材与中文整理（Outfit-DB 的提示词版权归 ChiHAL 与 SQZKaicho）
+- [PoseWear 官方公开库](https://posewear.pages.dev/) — 12 个公开库的 catalog 与 CDN 图片（表情、场景、光影、道具、家具、历代服饰、动画服装等）
+- [OpenList](https://github.com/OpenListTeam/OpenList) — 本地素材源的文件服务
+- [ComfyUI](https://github.com/comfyanonymous/ComfyUI) — 工作台调用的生图引擎
+- [ImageMagick](https://imagemagick.org/) — 服装集缩略图
+
+素材版权归原作者，本站仅做检索与提示词整理；如需商用请自行确认授权。18+ 条目在上游目录里带 `a` 标记，前端会默认隐藏。
+
+---
+
 ## 核心亮点
 
 ### 画师级参考检视台 · 线稿 × 深度图实时卷帘对比

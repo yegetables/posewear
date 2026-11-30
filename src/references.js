@@ -11,7 +11,9 @@
     const image = view || item;
     const display = view ? image.i || image.m : image.m || image.i;
     const path = display || image.o || image.t;
-    const url = new URL(path, (display ? site : assetHost).replace(/\/$/,'')+'/').href;
+    const localBase = typeof location !== 'undefined' ? location.origin : site;
+    const base = path && path.startsWith('/lan/') ? localBase : (display ? site : assetHost);
+    const url = new URL(path, base.replace(/\/$/,'')+'/').href;
     const en = language === 'en';
     const label = [libraries[item.type][en ? 1 : 0], en ? item.id : item.ti || item.zh || item.id,
       view && (en ? view.en : view.zh)].filter(Boolean).join(' · ');
