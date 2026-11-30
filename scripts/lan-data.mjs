@@ -4,14 +4,9 @@ import path from 'node:path';
 import { createReadStream, readFileSync } from 'node:fs';
 import { Readable } from 'node:stream';
 import { spawn } from 'node:child_process';
+import { lanCollections, lanListDir, lanMap, lanSignedUrl, lanText } from './lan-source.mjs';
 
-// LAN data source: an OpenList (AList) file server that mirrors the gallery
-// repositories. Catalogs are converted from the ComfyUI plugin format into the
-// PoseWear item schema; images are streamed through /lan/<collection>/<path>.
-const BASE = (process.env.POSEWEAR_LAN_BASE || '').replace(/\/+$/, '');
 const CACHE = path.join(os.homedir(), '.cache', 'posewear-lan');
-const CATALOG_TTL = Number(process.env.POSEWEAR_LAN_TTL || 6 * 3600) * 1000;
-const LINK_TTL = 10 * 60 * 1000;
 
 // Optional hand/vision-labelled style overrides (id -> {up,bang,form,st}).
 // Kept out of the upstream catalogs so it can be deleted to roll back.
@@ -20,14 +15,9 @@ try {
   STYLE_OVERRIDES = JSON.parse(readFileSync(new URL('../data/style-overrides.json', import.meta.url), 'utf8'));
 } catch { STYLE_OVERRIDES = {}; }
 
-const SOURCES = {
-  costume: { repo: '/comfyui/comfyui-costume-gallery-main', lib: 'library', file: 'data/costume-zh.json' },
-  portrait: { repo: '/comfyui/comfyui-portrait-gallery-main', lib: 'library', file: 'data/portrait-zh.json' },
-  hair: { repo: '/comfyui/comfyui-hairstyle-gallery-main', lib: 'library', file: 'data/hairstyle-zh.json' },
-  pose: { repo: '/comfyui/comfyui-pose-gallery-main', lib: 'library', file: 'data/pose-zh.json' },
-  cinematic: { repo: '/comfyui/comfyui-cinematic-gallery-main', lib: 'library', file: 'catalog.json' },
-  outfit: { repo: '/comfyui/Outfit-DB-20261126/Outfit-DB-20261126', lib: '', file: 'manifest.csv' },
-};
+const SOURCES = lanMap();
+
+export { lanCollections };
 
 export function lanCatalogNames() {
   const plural = { costume: 'costumes', portrait: 'portraits', pose: 'poses', cinematic: 'cinematics', outfit: 'outfits' };
@@ -36,13 +26,6 @@ export function lanCatalogNames() {
   return Object.keys(lanCollections()).map(key => plural[key] || key);
 }
 
-export function lanCollections() {  const raw = process.env.POSEWEAR_LAN_COLLECTIONS;
-  const want = (raw === undefined ? 'costume,portrait,hair' : raw)
-    .split(',').map(s => s.trim()).filter(Boolean);
-  return Object.fromEntries(want.filter(k => SOURCES[k]).map(k => [k, SOURCES[k]]));
-}
-
-const links = new Map();
 
 // Outfit plates are 941x1672 JPEGs; the grid needs small thumbnails.
 const THUMBS = path.join(CACHE, 'thumbs');
@@ -79,7 +62,7 @@ export async function lanThumb(uri) {
   if (!ready) {
     const job = thumbJobs.get(out) || (async () => {
       await fs.mkdir(path.dirname(out), { recursive: true });
-      const raw = await (await fetch(await signedUrl(source.repo + '/' + folder + '/' + file), { signal: AbortSignal.timeout(60000) })).arrayBuffer();
+      const raw = await (await fetch(await lanSignedUrl(source.repo + '/' + folder + '/' + file), { signal: AbortSignal.timeout(60000) })).arrayBuffer();
       // Keep the source extension: alpine ImageMagick cannot sniff format from a bare temp name.
       const ext = (file.match(/\.[a-z0-9]+$/i) || ['.img'])[0];
       const tmp = out + '.' + process.pid + ext;
@@ -92,46 +75,6 @@ export async function lanThumb(uri) {
   }
   return { status: 200, headers: { 'content-type': 'image/webp', 'cache-control': 'public, max-age=86400' },
     body: Readable.toWeb(createReadStream(out)) };
-}
-
-async function signedUrl(sourcePath) {
-  const hit = links.get(sourcePath);
-  if (hit && hit.until > Date.now()) return hit.url;
-  const response = await fetch(BASE + '/api/fs/get', {
-    method: 'POST',
-    headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ path: sourcePath, password: process.env.POSEWEAR_LAN_PASS || '' }),
-    signal: AbortSignal.timeout(20000),
-  });
-  const payload = await response.json().catch(() => null);
-  const url = payload?.data?.raw_url;
-  if (!url) throw new Error('LAN source ' + (payload?.message || 'HTTP ' + response.status) + ': ' + sourcePath);
-  links.set(sourcePath, { url, until: Date.now() + LINK_TTL });
-  return url;
-}
-
-async function listDir(sourcePath) {
-  const response = await fetch(BASE + '/api/fs/list', {
-    method: 'POST',
-    headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ path: sourcePath, password: process.env.POSEWEAR_LAN_PASS || '', page: 1, per_page: 500 }),
-    signal: AbortSignal.timeout(20000),
-  });
-  const payload = await response.json().catch(() => null);
-  const rows = payload?.data?.content;
-  if (!Array.isArray(rows)) throw new Error('LAN list failed: ' + sourcePath);
-  return rows.map(row => ({ name: row.name, dir: !!row.is_dir }));
-}
-
-async function sourceText(sourcePath) {
-  const file = path.join(CACHE, sourcePath.replace(/[^a-z0-9.-]+/gi, '_'));
-  if (Date.now() - (await fs.stat(file).catch(() => ({ mtimeMs: 0 }))).mtimeMs < CATALOG_TTL) {
-    return fs.readFile(file, 'utf8');
-  }
-  const text = await (await fetch(await signedUrl(sourcePath), { signal: AbortSignal.timeout(120000) })).text();
-  await fs.mkdir(CACHE, { recursive: true });
-  await fs.writeFile(file, text);
-  return text;
 }
 
 const join = (...parts) => parts.filter(Boolean).join('，');
@@ -211,7 +154,12 @@ function convertPortraitish(item, index, collection, prefix) {
   const title = item.title || item.name_zh || item.id;
   const ov = STYLE_OVERRIDES[item.id] || null;
   const der = deriveStyle(item.style_zh);
-  const tags = (der || ov) ? { ...(der || {}), ...(ov || {}) } : null;
+  // Upstream data wins: when the upstream record carries a hairstyle name we
+  // trust the fields derived from it and only fill its gaps from the overrides.
+  // Records without any upstream hairstyle name fall back to the overrides.
+  const tags = item.style_zh
+    ? { bang: der.bang || (ov && ov.bang) || '', form: der.form || (ov && ov.form) || '', up: der.up || (ov && ov.up) || false }
+    : (ov || null);
   return {
     id: item.id,
     no: prefix + String(index + 1).padStart(4, '0'),
@@ -368,24 +316,24 @@ function parseStyleFormula(formula) {
 
 async function convertOutfit() {
   const source = SOURCES.outfit;
-  const entries = (await listDir(source.repo)).filter(e => e.dir);
+  const entries = (await lanListDir(source.repo)).filter(e => e.dir);
   let manifest = [];
   try {
-    manifest = parseCsv(await sourceText(source.repo + '/' + source.file)).slice(1);
+    manifest = parseCsv(await lanText(source.repo + '/' + source.file)).slice(1);
   } catch { manifest = []; }
   const meta = new Map(manifest.map(r => [String(r[2] || '').toUpperCase().replace(/[^A-Z0-9]+/g, ' ').trim(), {
     author: r[0] || '', code: r[1] || '', en: r[2] || '', zh: r[3] || '', formula: r[5] || '', link: r[7] || '',
   }]));
   const items = [];
   for (const entry of entries) {
-    const files = (await listDir(source.repo + '/' + entry.name)).filter(f => !f.dir).map(f => f.name);
+    const files = (await lanListDir(source.repo + '/' + entry.name)).filter(f => !f.dir).map(f => f.name);
     const base = entry.name.replace(/^[^_]+_/, '');
     const key = base.toUpperCase().replace(/[^A-Z0-9]+/g, ' ').trim();
     const info = meta.get(key) || {};
     const board = files.find(f => /^01_board/i.test(f)) || '';
     const looks = files.filter(f => /\.(jpe?g|png|webp)$/i.test(f) && !/^01_board/i.test(f)).sort();
     let zh = '';
-    try { zh = (await sourceText(source.repo + '/' + entry.name + '/prompt_zh.txt')).trim(); } catch { zh = ''; }
+    try { zh = (await lanText(source.repo + '/' + entry.name + '/prompt_zh.txt')).trim(); } catch { zh = ''; }
     const url = rel => '/lan/outfit/' + encodeURIComponent(entry.name) + '/' + encodeURIComponent(rel);
     const thumb = rel => '/lan/outfit-thumb/' + encodeURIComponent(entry.name) + '/' + encodeURIComponent(rel);
     const angles = [];
@@ -426,7 +374,7 @@ export async function lanCatalogText(collection) {
   // Public deployments set POSEWEAR_LAN_COLLECTIONS='' and must never touch the LAN source.
   if (!lanCollections()[key]) return null;
   if (key === 'outfit') return JSON.stringify({ items: await convertOutfit() });
-  const payload = JSON.parse(await sourceText(source.repo + '/' + source.lib + '/' + source.file));
+  const payload = JSON.parse(await lanText(source.repo + '/' + source.lib + '/' + source.file));
   const list2 = Array.isArray(payload) ? payload : payload.items || [];
   const converted = key === 'pose'
     ? convertPoseList(list2)
@@ -458,7 +406,7 @@ export async function lanImage(uri) {
   const rest = decodeURIComponent(match[2]).replace(/\\/g, '/');
   if (rest.split('/').some(part => !part || part === '.' || part === '..')) return null;
   const target = [source.repo, source.lib, rest].filter(Boolean).join('/');
-  const response = await fetch(await signedUrl(target), {
+  const response = await fetch(await lanSignedUrl(target), {
     signal: AbortSignal.timeout(60000),
   });
   if (!response.ok) return { status: response.status, body: null };

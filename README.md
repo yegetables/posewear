@@ -41,7 +41,7 @@
 | --- | --- |
 | **可插拔素材源** | `POSEWEAR_LAN_BASE` + `POSEWEAR_LAN_COLLECTIONS` 指定哪些库从 AList/OpenList 读；未启用的库继续走官方公开目录与 CDN。公开部署把 `POSEWEAR_LAN_COLLECTIONS` 留空即为原版行为。 |
 | **两个新增库** | `摄影与运镜`（110 条：取景/机位/焦距/光圈/布光/调色/纹理/风格/艺术家）与 `原创服装集`（39 套 / 126 张：设计板 + 试穿图 + 分栏提示词，按作者与风格分类）。 |
-| **字段与筛选增强** | 人像/发型库增加 刘海、外形、束发、发色；场景库增加场景线，光影库增加光线类型，历代服饰增加性别；服装库从分类名回填颜色。补标结果单独存在 `data/style-overrides.json`，删掉即回滚。 |
+| **字段与筛选增强** | 人像/发型库增加 刘海、外形、束发、发色；场景库增加场景线，光影库增加光线类型，历代服饰增加性别；服装库从分类名回填颜色。补标结果单独存在 `data/style-overrides.json`，**只填上游留空的字段**（上游有值一律以它为准），删掉即回滚。 |
 | **工作台按职能分组** | 左侧按「人物 / 服装 / 姿势」三步挂载对应素材库入口；选择器内提供与首页一致的全量筛选（不再只有首页能筛）。 |
 | **ComfyUI 地址可配置** | 设置里可直接填任意可达的 ComfyUI 地址（`http(s)://host:port`），不再限制本机回环，配合 `POSEWEAR_DEFAULT_ENGINE` 给默认值。 |
 | **数据源面板** | 右上角「数据源」列出每个库的来源站点、来源项目、作者/版权、条目数、本地快照时间，可展开查看详情；并提供「检测更新」对比上游仓库最新提交。 |
@@ -83,12 +83,25 @@ POSEWEAR_BIND=0.0.0.0 npm start
 | `POSEWEAR_MEDIA_URL` | 官方 CDN | 公开库图片前缀；`-` 表示同源相对路径 |
 | `POSEWEAR_LAN_BASE` | 空 | AList/OpenList 站点根地址 |
 | `POSEWEAR_LAN_COLLECTIONS` | 空 | 从 AList 读的集合，逗号分隔：`costume,portrait,hair,pose,cinematic,outfit`；留空=全部在线 |
+| `POSEWEAR_LAN_MAP` | 内置布局 | JSON，覆盖某个集合在文件服务器上的目录：`{"costume":{"repo":"/photos/costume","lib":"","file":"catalog.json"}}` |
 | `POSEWEAR_LAN_PASS` | 空 | AList 目录密码（如果有） |
 | `POSEWEAR_LAN_TTL` | `21600` | 局域网目录缓存秒数 |
 | `POSEWEAR_LOCAL_ENGINE` | 空 | 设为 `comfyui` 时启用本机引擎卡片 |
 | `POSEWEAR_DEFAULT_ENGINE` | 空 | ComfyUI 地址默认值，例 `http://192.168.1.10:8188` |
 | `POSEWEAR_ENGINE_ALLOW` | `*` | 允许的引擎地址白名单（逗号分隔 host[:port]） |
 | `POSEWEAR_COMFY_WORKFLOW` | 空 | 多参考图用的 API 工作流 JSON 路径 |
+
+**接自己的文件服务器（AList / OpenList）**
+
+只需要三个变量：服务器根地址、要替换的集合、以及（如果目录结构不同）目录映射：
+
+```bash
+POSEWEAR_LAN_BASE=http://192.168.1.20:52440
+POSEWEAR_LAN_COLLECTIONS=costume,portrait,hair,pose
+POSEWEAR_LAN_MAP='{"costume":{"repo":"/my/costume","lib":"","file":"catalog.json"}}'
+```
+
+映射里只有 `repo`（集合根目录）、`lib`（相对子目录，可空）、`file`（catalog 文件）三项；未写的集合沿用内置布局。文件服务只要兼容 OpenList 的 `/api/fs/get`、`/api/fs/list` 即可。
 
 `test/.env.public` 是「与原版一致、全在线」的模板；`test/.env.production` 是本项目作者自用的示例（含 AList 与内网地址），**不要直接用于公开部署**。
 

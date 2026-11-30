@@ -4480,48 +4480,7 @@ body.studio .top {
   color: var(--mu);
 }
 
-.step-libs {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 5px;
-  margin-top: 6px;
-}
 
-.step-libs .lq {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-  min-height: 29px;
-  padding: 4px 8px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  font-size: 11.5px;
-  color: var(--tx2);
-  background: var(--bg2);
-  text-align: left;
-}
-
-.step-libs .lq:is(:hover, :focus-visible) {
-  background: var(--sf);
-  color: var(--tx);
-}
-
-.step-libs .lq.used {
-  border-color: color-mix(in srgb, var(--acc) 45%, var(--line));
-  color: var(--tx);
-}
-
-.step-libs .lq i.on {
-  min-width: 17px;
-  padding: 1px 4px;
-  border-radius: 5px;
-  text-align: center;
-  font-style: normal;
-  font-size: 10.5px;
-  color: var(--bg);
-  background: var(--acc);
-}
 
 .lib-quick {
   display: grid;

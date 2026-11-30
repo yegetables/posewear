@@ -425,40 +425,6 @@
   const sceneTypes = otherTypes.filter(type => !['expr', 'hair', 'scene'].includes(type));
   $('#wbOtherTypes').innerHTML = sceneTypes.map(type => typeButton(type, 'data-pick')).join('');
 
-  // Every collection is reachable from the step it belongs to: the step's own
-  // chips list the libraries that feed it, so nothing needs a detour through the gallery.
-  const libAll = C.COLLECTIONS || [];
-  const LIB_BY_STEP = {
-    wbLibPerson: ['portrait', 'expr'],
-    wbLibGarment: ['costume', 'outfit', 'anime', 'dyn'],
-    wbLibPose: ['pose', 'depth'],
-  };
-  function libCounts() {
-    const counts = {};
-    const add = (type, n) => counts[type] = (counts[type] || 0) + n;
-    for (const p of W.persons) if (p.k) add((A.ITEMS[p.k] || {}).type, 1);
-    for (const g of W.garments) add((A.ITEMS[g.k] || {}).type || 'costume', 1);
-    for (const p of W.poses) add((A.ITEMS[p.k] || {}).type || 'pose', 1);
-    for (const e of W.exprs) add((A.ITEMS[e.k] || {}).type || 'expr', 1);
-    for (const o of W.extraRefs) add((A.ITEMS[o.k] || {}).type, 1);
-    return counts;
-  }
-  function renderLibAll() {
-    const used = libCounts();
-    const byId = Object.fromEntries(libAll.map(c => [c.id, c]));
-    for (const [boxId, ids] of Object.entries(LIB_BY_STEP)) {
-      const box = $('#' + boxId);
-      if (!box) continue;
-      box.innerHTML = ids.filter(id => byId[id]).map(id => {
-        const c = byId[id];
-        const n = used[id] || 0;
-        const badge = n ? `<i class="on">${n}</i>` : '';
-        return `<button type="button" class="lq${n ? ' used' : ''}" data-pick="${id}" title="${esc(c.title)}">${esc(c.label)}${badge}</button>`;
-      }).join('');
-    }
-  }
-  renderLibAll();
-
   const thumbnail = (ref, it) => ref.url || (it.angles ? A.ath(it.angles[ref.ai ?? it.ai].t) : A.thumb(it));
 
   function pickRow(ref, slot, index) {
@@ -825,8 +791,7 @@
       : '<button class="empty0" data-pick="pose"><span><b>选择姿势</b></span></button>';
     renderHairScene();
     renderOther();
-    renderLibAll();
-
+  
     if ($('#wbClearAll')) $('#wbClearAll').hidden = !allSelectedCount();
     $('#wbBatch').hidden = poseGroups(W.poses).length < 2;
     $$('[data-bm]').forEach(b => b.classList.toggle('on', b.dataset.bm === W.bm));

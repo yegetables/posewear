@@ -5,7 +5,20 @@ import path from 'node:path';
 // Compares each local snapshot (mirrored on the LAN file server) with the
 // upstream repository's newest commit. Results are cached for ten minutes so
 // repeated clicks don't burn GitHub's anonymous rate limit.
+import { lanCollections, lanJoin, lanSource, lanStat } from './lan-source.mjs';
+
 const BASE = (process.env.POSEWEAR_LAN_BASE || '').replace(/\/+$/, '');
+
+// The snapshot path is derived from the adapter map, so moving the files on the
+// server only requires POSEWEAR_LAN_MAP, not an edit here.
+function snapshotOf(entry) {
+  if (entry.id === 'outfit') {
+    const source = lanSource('outfit');
+    return source && lanCollections().outfit ? lanJoin(source.repo, source.lib, source.file) : entry.snapshot;
+  }
+  const source = entry.id && lanSource(entry.id);
+  return source && lanCollections()[entry.id] ? lanJoin(source.repo, source.lib, source.file) : entry.snapshot;
+}
 const CACHE = path.join(os.homedir(), '.cache', 'posewear-lan', 'updates.json');
 const TTL = 10 * 60 * 1000;
 
@@ -66,20 +79,6 @@ const CDN_SOURCE = {
   license: '见 pswear 仓库 LICENSE',
 };
 
-async function snapshotTime(sourcePath) {
-  if (!BASE || !sourcePath) return null;
-  const response = await fetch(BASE + '/api/fs/get', {
-    method: 'POST',
-    headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ path: sourcePath, password: process.env.POSEWEAR_LAN_PASS || '' }),
-    signal: AbortSignal.timeout(20000),
-  });
-  const payload = await response.json().catch(() => null);
-  const modified = payload?.data?.modified;
-  if (!modified) return null;
-  return modified;
-}
-
 async function latestCommit(owner, repo) {
   const headers = { accept: 'application/vnd.github+json', 'user-agent': 'posewear-lan' };
   if (process.env.POSEWEAR_GITHUB_TOKEN) headers.authorization = 'Bearer ' + process.env.POSEWEAR_GITHUB_TOKEN;
@@ -121,7 +120,7 @@ async function checkGallery(entry) {
     result.upstream = 'https://github.com/' + entry.owner + '/' + entry.repo;
   }
   try {
-    result.localAt = await snapshotTime(entry.snapshot);
+    result.localAt = await lanStat(snapshotOf(entry));
   } catch (error) {
     result.note = error.message;
   }
