@@ -43,9 +43,13 @@
     field: 'image[]',
     proto: 'edits',
     proxy: false,
+    engineUrl: '',
   };
   const storedConfig = LS('wbCfg');
   const cfg = { ...defaultConfig, ...(Object.hasOwn(PROV, storedConfig?.prov) ? storedConfig : {}) };
+  // With a local engine present and no API key anywhere, prefer the local one
+  // instead of greeting the user with 未配置 API.
+  if (localEngine && !cfg.key && cfg.prov !== 'local') cfg.prov = 'local';
 
   // ---------- Presets & Studio State ----------
   const CHARS = [
@@ -417,8 +421,43 @@
 
   // ---------- Board & Slot Rendering ----------
   const typeButton = (type, attr) => `<button type="button" ${attr}="${type}">${boardLabels[type]}</button>`;
-  const extraAccordionTypes = otherTypes.filter(type => type !== 'hair' && type !== 'scene');
-  $('#wbOtherTypes').innerHTML = extraAccordionTypes.map(type => typeButton(type, 'data-pick')).join('');
+  // Upstream gives hair and scene their own steps; 表情 lives in the 人物 step.
+  const sceneTypes = otherTypes.filter(type => !['expr', 'hair', 'scene'].includes(type));
+  $('#wbOtherTypes').innerHTML = sceneTypes.map(type => typeButton(type, 'data-pick')).join('');
+
+  // Every collection is reachable from the step it belongs to: the step's own
+  // chips list the libraries that feed it, so nothing needs a detour through the gallery.
+  const libAll = C.COLLECTIONS || [];
+  const LIB_BY_STEP = {
+    wbLibPerson: ['portrait', 'expr'],
+    wbLibGarment: ['costume', 'outfit', 'anime', 'dyn'],
+    wbLibPose: ['pose', 'depth'],
+  };
+  function libCounts() {
+    const counts = {};
+    const add = (type, n) => counts[type] = (counts[type] || 0) + n;
+    for (const p of W.persons) if (p.k) add((A.ITEMS[p.k] || {}).type, 1);
+    for (const g of W.garments) add((A.ITEMS[g.k] || {}).type || 'costume', 1);
+    for (const p of W.poses) add((A.ITEMS[p.k] || {}).type || 'pose', 1);
+    for (const e of W.exprs) add((A.ITEMS[e.k] || {}).type || 'expr', 1);
+    for (const o of W.extraRefs) add((A.ITEMS[o.k] || {}).type, 1);
+    return counts;
+  }
+  function renderLibAll() {
+    const used = libCounts();
+    const byId = Object.fromEntries(libAll.map(c => [c.id, c]));
+    for (const [boxId, ids] of Object.entries(LIB_BY_STEP)) {
+      const box = $('#' + boxId);
+      if (!box) continue;
+      box.innerHTML = ids.filter(id => byId[id]).map(id => {
+        const c = byId[id];
+        const n = used[id] || 0;
+        const badge = n ? `<i class="on">${n}</i>` : '';
+        return `<button type="button" class="lq${n ? ' used' : ''}" data-pick="${id}" title="${esc(c.title)}">${esc(c.label)}${badge}</button>`;
+      }).join('');
+    }
+  }
+  renderLibAll();
 
   const thumbnail = (ref, it) => ref.url || (it.angles ? A.ath(it.angles[ref.ai ?? it.ai].t) : A.thumb(it));
 
@@ -694,10 +733,13 @@
     W.dirty = false;
     W.view = 'board';
     window.PoseWearCanvas?.clearLayout();
+    const traySig = LS('wbTraySig');
+    SV('wbTraySig', '');
     saveDraft();
     render();
     loadExample();
     toast('已清空素材', () => {
+      SV('wbTraySig', traySig || '');
       W.persons = snap.persons;
       W.garments = snap.garments;
       W.poses = snap.poses;
@@ -783,6 +825,7 @@
       : '<button class="empty0" data-pick="pose"><span><b>选择姿势</b></span></button>';
     renderHairScene();
     renderOther();
+    renderLibAll();
 
     if ($('#wbClearAll')) $('#wbClearAll').hidden = !allSelectedCount();
     $('#wbBatch').hidden = poseGroups(W.poses).length < 2;
@@ -795,9 +838,9 @@
 
     const ok = configured();
     $('#wbDot').className = 'dot' + (ok ? ' on' : '');
-    $('#wbProv').textContent = provLabel() || '未配置 API';
+    $('#wbProv').textContent = provLabel() || (cfg.prov === 'local' ? '本机引擎 · 选择模型' : '未配置 API');
     $('#wbDot2').className = 'dot' + (ok ? ' on' : '');
-    $('#wbProv2').textContent = ok ? PROV[cfg.prov].name : '未配置 API';
+    $('#wbProv2').textContent = ok ? PROV[cfg.prov].name : cfg.prov === 'local' ? '本机引擎 · 选择模型' : '未配置 API';
 
     const hairCount = W.extraRefs.filter(r => refType(r) === 'hair').length;
     const sceneCount = W.extraRefs.filter(r => refType(r) === 'scene').length;
@@ -1138,6 +1181,8 @@
   let pkTimer;
   let pkFav = false;
   let pkCat = '';
+  let pkF = {};
+  let pkFMore = {};
   let pkMatches = [];
   let pkRendered = 0;
 
@@ -1186,6 +1231,7 @@
     const bar = $('#pkBar');
     const favBtn = $('#pkFavOnly');
     const catsEl = $('#pkCats');
+    const rowsEl = $('#pkFilters');
     if (!bar || !pkItems) return;
     const visible = pkItems.filter(A.ok);
     const favCount = visible.filter(it => A.st.fav.has(it.k)).length;
@@ -1193,6 +1239,31 @@
     favBtn.hidden = !favCount;
     favBtn.classList.toggle('on', pkFav);
     favBtn.setAttribute('aria-pressed', String(pkFav));
+
+    if (rowsEl) {
+      const defs = (C.FDEF && C.FDEF[pkType]) || [];
+      const rows = defs.map(([key, label]) => {
+        const freq = {};
+        for (const it of visible) for (const v of A.val(it, key)) if (String(v).trim()) freq[v] = (freq[v] || 0) + 1;
+        const entries = Object.entries(freq).sort((a, b) => b[1] - a[1]);
+        if (entries.length < 2 && !pkF[key]) return '';
+        const LIMIT = 12;
+        const shown = pkFMore[key] ? entries : entries.slice(0, LIMIT);
+        const rest = entries.length - shown.length;
+        const more = rest > 0
+          ? `<button type="button" class="chip more" data-pk-more="${key}">还有 ${rest} 项</button>`
+          : entries.length > LIMIT && pkFMore[key]
+            ? `<button type="button" class="chip more" data-pk-more="${key}">收起</button>`
+            : '';
+        const chips = shown.map(([v, n]) => {
+          const on = pkF[key] === v;
+          return `<button type="button" class="chip ${on ? 'on' : ''}" data-pk-f="${key}" data-v="${esc(v)}" aria-pressed="${on}">${esc(v)}<i>${n}</i></button>`;
+        }).join('') + more;
+        return `<div class="frow" role="group" aria-label="${label}"><label>${label}</label><button type="button" class="chip ${!pkF[key] ? 'on' : ''}" data-pk-f="${key}" data-v="" aria-pressed="${!pkF[key]}">全部</button>${chips}</div>`;
+      }).filter(Boolean);
+      rowsEl.innerHTML = rows.join('');
+      rowsEl.hidden = !rows.length;
+    }
 
     const counts = new Map();
     for (const it of visible) {
@@ -1206,7 +1277,7 @@
       catsEl.innerHTML =
         `<button type="button" class="chip ${!pkCat ? 'on' : ''}" data-pk-cat="" aria-pressed="${!pkCat}">全部</button>` +
         entries.map(([cat, n]) => `<button type="button" class="chip ${pkCat === cat ? 'on' : ''}" data-pk-cat="${esc(cat)}" aria-pressed="${pkCat === cat}">${esc(cat)}<i>${n}</i></button>`).join('');
-      catsEl.hidden = false;
+      catsEl.hidden = true;
     } else {
       catsEl.innerHTML = '';
       catsEl.hidden = true;
@@ -1217,6 +1288,7 @@
   async function showPickerType(type, anchor, initialKey) {
     clearTimeout(pkTimer);
     const prevPose = poseType(pkType) && poseType(type);
+    if (pkType !== type) { pkF = {}; pkFMore = {}; }
     pkType = type;
     pkItems = null;
     if (!prevPose) { pkFav = false; pkCat = ''; }
@@ -1229,12 +1301,13 @@
       tab.setAttribute('aria-pressed', on);
     }
 
-    const group = garmentTypes.includes(type) ? garmentTypes : otherTypes.includes(type) ? otherTypes : null;
+    const slotGroup = C.pickGroup(type);
+    const group = slotGroup ? slotGroup.types : null;
     const tabs = $('#pkMaterialTypes');
     tabs.hidden = !group;
     if (group) {
       if (tabs.dataset.group !== group[0]) {
-        tabs.innerHTML = group.map(kind => typeButton(kind, 'data-pk-material')).join('');
+        tabs.innerHTML = group.map(kind => `<button type="button" data-pk-material="${kind}">${esc(C.LABELS[kind] || boardLabels[kind])}</button>`).join('');
         tabs.dataset.group = group[0];
       }
       for (const tab of tabs.children) {
@@ -1246,7 +1319,7 @@
 
     if ($('#pkBar')) $('#pkBar').hidden = true;
     $('#pkDone').hidden = false;
-    $('#pkT').textContent = poses ? pickerPoseTitle() : group === otherTypes ? '其他素材' : group === garmentTypes ? '选择服装' : '选择人物';
+    $('#pkT').textContent = poses ? pickerPoseTitle() : slotGroup ? slotGroup.title : '选择素材';
     const grid = $('#pkG');
     if (!A.DATA[type]) grid.innerHTML = '<div class="skel"></div>'.repeat(12);
 
@@ -1297,6 +1370,9 @@
       if (!A.ok(it)) return false;
       if (pkFav && !A.st.fav.has(it.k)) return false;
       if (pkCat && pkItemCat(it) !== pkCat) return false;
+      for (const [key, value] of Object.entries(pkF)) {
+        if (value && !A.val(it, key).includes(value)) return false;
+      }
       if (!words.length) return true;
       const text = [
         it.id, it.no, it.ti, it.zh, it.en, it.ja,
@@ -1374,6 +1450,23 @@
     if (e.target.id === 'pk') return pkClose();
     if (e.target.closest('#pkFavOnly')) { pkFav = !pkFav; drawPkFilters(); drawPk(); return; }
     const catBtn = e.target.closest('[data-pk-cat]');
+    const moreBtn = e.target.closest('[data-pk-more]');
+    if (moreBtn) {
+      const key = moreBtn.dataset.pkMore;
+      pkFMore[key] = !pkFMore[key];
+      drawPkFilters();
+      return;
+    }
+    const fBtn = e.target.closest('[data-pk-f]');
+    if (fBtn) {
+      const key = fBtn.dataset.pkF;
+      const value = fBtn.dataset.v;
+      if (!value || pkF[key] === value) delete pkF[key];
+      else pkF[key] = value;
+      drawPkFilters();
+      drawPk();
+      return;
+    }
     if (catBtn) { pkCat = catBtn.dataset.pkCat; drawPkFilters(); drawPk(); return; }
     const tab = e.target.closest('[data-pk-type]');
     if (tab) { if (tab.dataset.pkType !== pkType) showPickerType(tab.dataset.pkType, pickerAnchor()); return; }
@@ -1509,6 +1602,8 @@
     cancelConnectionCheck();
     const preset = settings.prov === 'local' && localPreset;
     $('#cfCheckpointW').hidden = !preset;
+    $('#cfEngineW').hidden = settings.prov !== 'local';
+    $('#cfEngineUrl').value = settings.engineUrl || '';
     if (preset) {
       const files = settings.checkpoint && !checkpoints.includes(settings.checkpoint)
         ? [settings.checkpoint, ...checkpoints]
@@ -1567,6 +1662,7 @@
       proxy: $('#cfProxy').checked,
     };
     if (prov === 'local' && localPreset) settings.checkpoint = $('#cfCheckpoint').value;
+    if (prov === 'local') settings.engineUrl = $('#cfEngineUrl').value.trim();
     return settings;
   }
 
@@ -1686,7 +1782,7 @@
         if (!check.signal.aborted) msg(result);
         return;
       }
-      const reply = await fetch('/api/local/status', { headers: { 'x-posewear-local': '1' }, signal: check.signal });
+      const reply = await fetch('/api/local/status', { headers: { 'x-posewear-local': '1', ...(settings.engineUrl ? { 'x-posewear-engine-url': settings.engineUrl } : {}) }, signal: check.signal });
       if (localPreset && reply.status === 503) throw Error('无法连接本机 ComfyUI。请先启动服务，再测试连接。');
       if (!reply.ok) throw Error(await reply.text());
       const status = await reply.json();
@@ -2267,6 +2363,23 @@
     };
   }
 
+  // Brings the floating tray's selection into the studio when the gallery
+  // hands over control, so opening 工作台 from the nav keeps what the user picked.
+  async function importTray(items, sig) {
+    if (!Array.isArray(items) || !items.length) return false;
+    if (sig && sig === LS('wbTraySig')) return false;
+    await init();
+    const groups = { portrait: [], garment: [], pose: [], expr: [], extra: [] };
+    for (const it of items) {
+      if (!A.ITEMS[it.k]) continue;
+      groups[A.studioSlot(it.type)].push(it);
+    }
+    if (!Object.values(groups).some(list => list.length)) return false;
+    if (sig) SV('wbTraySig', sig);
+    await setSel(groups, '');
+    return true;
+  }
+
   let importVersion = 0;
   async function setSel(sel, extraText, draft) {
     const version = ++importVersion;
@@ -2553,6 +2666,7 @@
 
   window.WB = {
     copyStudioBrief,
+    importTray,
     async show() {
       try {
         await init();

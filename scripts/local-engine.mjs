@@ -3,16 +3,34 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { randomUUID, randomInt } from 'node:crypto';
 
 // This adapter runs in the loopback preview process. Only its operator chooses the backend and workflow.
+// Which engine origins may be used. POSEWEAR_ENGINE_ALLOW='*' (default) accepts any
+// http(s) origin the browser sends; otherwise a comma list of host[:port] entries.
+function engineAllowed(origin) {
+  const allow = process.env.POSEWEAR_ENGINE_ALLOW || '*';
+  if (allow.trim() === '*') return true;
+  const url = new URL(origin);
+  const host = url.hostname, hostPort = url.hostname + ':' + url.port;
+  const loop = ['127.0.0.1', 'localhost', '[::1]', '::1'];
+  return loop.includes(host) || allow.split(',').map(s => s.trim()).filter(Boolean)
+    .some(entry => entry === host || entry === hostPort);
+}
+
+function originOf(raw) {
+  const url = new URL(String(raw).trim());
+  if (!['http:', 'https:'].includes(url.protocol) || url.username || url.password ||
+      url.pathname !== '/' || url.search || url.hash) throw Error('引擎地址必须是 http(s) 的根地址');
+  if (!engineAllowed(url.origin)) throw Error('引擎地址不在允许列表内: ' + url.origin);
+  return url.origin;
+}
+
 export function localEngine(env) {
   const name = env.POSEWEAR_LOCAL_ENGINE || 'comfyui';
   if (name === 'off') return null;
   if (!['comfyui','sd-cpp'].includes(name)) throw Error('POSEWEAR_LOCAL_ENGINE must be comfyui, sd-cpp or off');
-  const origin = new URL(env.POSEWEAR_LOCAL_URL || (name === 'comfyui' ? 'http://127.0.0.1:8188' : 'http://127.0.0.1:1234'));
-  if (!['127.0.0.1','localhost','[::1]'].includes(origin.hostname) || !['http:','https:'].includes(origin.protocol) ||
-      origin.username || origin.password || origin.pathname !== '/' || origin.search || origin.hash) throw Error('POSEWEAR_LOCAL_URL must be a loopback origin');
+  const origin = originOf(env.POSEWEAR_LOCAL_URL || (name === 'comfyui' ? 'http://127.0.0.1:8188' : 'http://127.0.0.1:1234'));
   const preset = name === 'comfyui' && !env.POSEWEAR_COMFY_WORKFLOW;
   const workflow = preset ? new URL('../docs/comfyui/img2img-api.json',import.meta.url) : env.POSEWEAR_COMFY_WORKFLOW;
-  return {name,origin:origin.origin,workflow,preset};
+  return {name,origin,workflow,preset};
 }
 
 async function upstream(engine, path, signal, init = {}) {
@@ -89,6 +107,11 @@ export async function localRequest(engine,request) {
   const url=new URL(request.url);
   if (request.headers.get('x-posewear-local')!=='1' || (request.method==='POST' && request.headers.get('origin')!==url.origin))
     return new Response(null,{status:403});
+  const custom = request.headers.get('x-posewear-engine-url');
+  if (custom) {
+    try { engine = { ...engine, origin: originOf(custom) }; }
+    catch (error) { return new Response(error.message,{status:400}); }
+  }
   const signal=AbortSignal.any([request.signal,AbortSignal.timeout(180000)]);
   try {
     if(url.pathname==='/api/local/status' && request.method==='GET') {

@@ -1062,6 +1062,116 @@ body.studio .tools {
   font-weight: 600;
 }
 
+.upd-pop {
+  width: 21rem;
+}
+
+.upd-list {
+  margin-top: 10px;
+  max-height: 300px;
+  overflow: auto;
+}
+
+.upd-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 7px 0;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+  color: var(--tx);
+  text-decoration: none;
+}
+
+.upd-row b {
+  font-weight: 600;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.upd-meta {
+  flex: 1;
+  min-width: 0;
+  color: var(--tx2);
+  font-size: 11.5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.upd-st {
+  font-style: normal;
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+
+.upd-st.ok { color: var(--ok); }
+.upd-st.bad { color: var(--bad); }
+.upd-st.warn { color: #d98600; }
+.upd-st.dim { color: var(--tx2); }
+
+.upd-item {
+  border-top: 1px solid var(--line);
+}
+
+.upd-item .upd-row {
+  border-top: 0;
+}
+
+.upd-more {
+  padding: 0 0 8px;
+}
+
+.upd-more summary {
+  cursor: pointer;
+  font-size: 11.5px;
+  color: var(--tx2);
+  list-style: none;
+  padding-left: 1px;
+}
+
+.upd-more summary::-webkit-details-marker { display: none; }
+
+.upd-more summary::before {
+  content: '＋ ';
+  font-weight: 600;
+}
+
+.upd-more[open] summary::before {
+  content: '－ ';
+}
+
+.upd-dl {
+  margin: 6px 0 0;
+  display: grid;
+  grid-template-columns: 4.6rem minmax(0, 1fr);
+  gap: 4px 8px;
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+
+.upd-dl dt {
+  color: var(--tx3, var(--tx2));
+}
+
+.upd-dl dd {
+  margin: 0;
+  color: var(--tx);
+  word-break: break-word;
+}
+
+.upd-dl a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+.upd-dl code { font-size: 11px; word-break: break-all; color: var(--tx2); }
+
+.upd-dim { color: var(--tx2); font-style: normal; }
+
+.upd-time {
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--tx2);
+}
+
 #noticeAction:not([hidden]),
 #noticeReload:not([hidden]) {
   margin-bottom: 12px;
@@ -1397,15 +1507,10 @@ body.none0 #sketchBtn {
 
 .frow {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
   padding: 3px 4px;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-
-.frow::-webkit-scrollbar {
-  display: none;
 }
 
 .frow > * {
@@ -4363,6 +4468,157 @@ body.studio .top {
   font-variant-numeric: tabular-nums;
 }
 
+.lib-hint {
+  font-size: 11px;
+  color: var(--mu);
+}
+
+.step-hint {
+  margin: 6px 0 0;
+  font-size: 10.8px;
+  line-height: 1.45;
+  color: var(--mu);
+}
+
+.step-libs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+  margin-top: 6px;
+}
+
+.step-libs .lq {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-height: 29px;
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 11.5px;
+  color: var(--tx2);
+  background: var(--bg2);
+  text-align: left;
+}
+
+.step-libs .lq:is(:hover, :focus-visible) {
+  background: var(--sf);
+  color: var(--tx);
+}
+
+.step-libs .lq.used {
+  border-color: color-mix(in srgb, var(--acc) 45%, var(--line));
+  color: var(--tx);
+}
+
+.step-libs .lq i.on {
+  min-width: 17px;
+  padding: 1px 4px;
+  border-radius: 5px;
+  text-align: center;
+  font-style: normal;
+  font-size: 10.5px;
+  color: var(--bg);
+  background: var(--acc);
+}
+
+.lib-quick {
+  display: grid;
+  gap: 10px;
+}
+
+.lq-group {
+  display: grid;
+  gap: 5px;
+}
+
+.lq-h {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 11.5px;
+}
+
+.lq-h b {
+  font-weight: 600;
+  color: var(--tx);
+}
+
+.lq-h span {
+  color: var(--mu);
+  font-size: 10.5px;
+}
+
+.lq-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.lib-quick .lq {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-height: 31px;
+  padding: 5px 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 12px;
+  color: var(--tx2);
+  background: var(--bg2);
+  text-align: left;
+}
+
+.lib-quick .lq:is(:hover, :focus-visible) {
+  background: var(--sf);
+  color: var(--tx);
+}
+
+.lib-quick .lq.used {
+  border-color: color-mix(in srgb, var(--acc) 45%, var(--line));
+  color: var(--tx);
+}
+
+.lib-quick .lq i {
+  font-style: normal;
+  font-size: 10.5px;
+  color: var(--mu);
+  font-variant-numeric: tabular-nums;
+}
+
+.lib-quick .lq i.on {
+  min-width: 17px;
+  padding: 1px 4px;
+  border-radius: 5px;
+  text-align: center;
+  color: var(--bg);
+  background: var(--acc);
+}
+
+.pk-filters {
+  display: grid;
+  gap: 2px;
+  padding: 4px 14px 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.pk-filters .frow {
+  min-height: 26px;
+}
+
+.pk-filters .frow .chip.more {
+  color: var(--mu);
+  border-style: dashed;
+}
+
+.pk-filters .frow > label {
+  font-size: 11px;
+  color: var(--mu);
+  min-width: 2.6rem;
+}
+
 .other-types {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -6658,7 +6914,7 @@ html:lang(tr) .st-r .hl:empty::before {
   text-underline-offset: 3px;
 }
 
-#cfg.local-engine .cfg-b :is(.fld:not(#cfCheckpointW), .tg, .note),
+#cfg.local-engine .cfg-b :is(.fld:not(#cfCheckpointW):not(#cfEngineW), .tg, .note),
 #cfg.local-engine .cfg-b .grp:not(:first-child),
 #cfg.local-engine #cfClr {
   display: none;
@@ -8171,13 +8427,6 @@ a.hlb-ref:hover {
   }
   body.studio #tray {
     width: min(780px, calc(100vw - var(--studio-controls) - 84px));
-  }
-}
-
-@media (min-width: 761px) {
-  .frow {
-    -webkit-mask-image: linear-gradient(90deg, #000 93%, transparent 99%);
-    mask-image: linear-gradient(90deg, #000 93%, transparent 99%);
   }
 }
 

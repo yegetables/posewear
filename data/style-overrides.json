@@ -1,0 +1,9342 @@
+{
+"f000a1c4200": {
+"bang": "中分"
+},
+"f000fa12e8d": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "直发",
+"st": "侧分·直发",
+"up": false
+},
+"f002475397d": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"f0055f47a20": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"f009267e478": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f00afdcdc1b": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "直发",
+"st": "侧分·直发",
+"up": false
+},
+"f00caf968d5": {
+"bang": "空气刘海"
+},
+"f00d0cfc2f0": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"f00f39a3a94": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f0136826b57": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f014adf6c53": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f015317ba06": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f018e090442": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f01adeae4ad": {
+"bang": "中分"
+},
+"f01c9a2b7e8": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f01d2621562": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f01d89535c5": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f01dd5f818e": {
+"bang": "无刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "无刘海·直发",
+"up": false
+},
+"f02920397d9": {
+"bang": "空气刘海"
+},
+"f02977ebdcb": {
+"bang": "中分"
+},
+"f0298caea4d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"f029a34a679": {
+"bang": "空气刘海"
+},
+"f02a2deb8bc": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f030348477b": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f0312098dae": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f03337617f6": {
+"bang": "空气刘海"
+},
+"f038d46a871": {
+"bang": "中分"
+},
+"f03b405761e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f03cfef26d7": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f041ee5b0fd": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f042429bfb7": {
+"bang": "侧分"
+},
+"f043d620012": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f04547b94cd": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"f0457e14faa": {
+"bang": "中分"
+},
+"f04f3532ec7": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f056ba77873": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f05affc7539": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f05f855023c": {
+"bang": "斜分"
+},
+"f061205ad14": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f0615411a66": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f06543bcaec": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f069bb87789": {
+"bang": "侧分"
+},
+"f06e6c1eadf": {
+"bang": "空气刘海"
+},
+"f06fa3df594": {
+"bang": "中分"
+},
+"f0700e56c83": {
+"bang": "中分"
+},
+"f0727ce9379": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f07ed3958c1": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f080d987bfd": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f082d08e523": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f08678fcedf": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f087c9590e3": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "直发",
+"st": "侧分·直发",
+"up": false
+},
+"f08bdb6ffb4": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f08cf714921": {
+"bang": "空气刘海"
+},
+"f092713aa6b": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f0937d9bc47": {
+"bang": "斜分"
+},
+"f0970d05100": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f098ba5f534": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f09ab713d45": {
+"bang": "中分"
+},
+"f09fb36619a": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f09fcc0804c": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f0a429b30f8": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f0aa1eb7ff9": {
+"bang": "空气刘海"
+},
+"f0b30909a2a": {
+"bang": "中分"
+},
+"f0b5a5bfb5e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f0b79f10d13": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f0b815b84f1": {
+"bang": "中分"
+},
+"f0bab310679": {
+"bang": "侧分"
+},
+"f0bcc8dd79c": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f0bdab9946c": {
+"bang": "中分"
+},
+"f0bf1f14959": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f0bf4154588": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"f0bfb6b6914": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f0c0300a79d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f0c24bfa0a1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f0c40a112e4": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f0c4cb30263": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f0c683165a3": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f0cab72f7a5": {
+"bang": "无刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "无刘海·直发",
+"up": false
+},
+"f0caff0d8b2": {
+"bang": "斜分"
+},
+"f0cefe3f7f3": {
+"bang": "碎刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "碎刘海·直发",
+"up": false
+},
+"f0d4e0798bc": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "直发",
+"st": "侧分·直发",
+"up": false
+},
+"f0d5478521c": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f0e0c59fdc4": {
+"bang": "中分"
+},
+"f0e261233e0": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f0e996f7ae1": {
+"bang": "中分"
+},
+"f0ea4765df0": {
+"bang": "中分"
+},
+"f0ed328cb48": {
+"bang": "中分"
+},
+"f0f2ab70e92": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "齐刘海·直发",
+"up": false
+},
+"f0f5fb4d66f": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f0f60d4ec73": {
+"bang": "空气刘海"
+},
+"f109feb2569": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f116c960cc9": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f117337e036": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f1214ac9254": {
+"bang": "中分"
+},
+"f121851bf89": {
+"bang": "斜分"
+},
+"f124c6f2079": {
+"bang": "斜分"
+},
+"f125a368198": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f1273c36b1d": {
+"bang": "空气刘海"
+},
+"f128f44ea0b": {
+"bang": "中分"
+},
+"f12bf2976fe": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f12f3043e18": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f1319c5c414": {
+"bang": "侧分"
+},
+"f134ec4bbeb": {
+"bang": "中分"
+},
+"f1359b46252": {
+"bang": "斜分"
+},
+"f13623e2281": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f13732eb704": {
+"bang": "中分"
+},
+"f13d2325029": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f13f5b94913": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f1401f1f845": {
+"bang": "中分"
+},
+"f142daec735": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"f14592dc879": {
+"bang": "空气刘海"
+},
+"f149b2b1f8b": {
+"bang": "空气刘海"
+},
+"f14bde4965d": {
+"bang": "空气刘海"
+},
+"f14dff7b76c": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f1583541da2": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"f15a036d660": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f15c2d56b5c": {
+"bang": "斜分"
+},
+"f15dafc1639": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f1648ddafc0": {
+"bang": "空气刘海"
+},
+"f1661864c95": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f16e87577ba": {
+"bang": "空气刘海"
+},
+"f16f0738092": {
+"bang": "斜分"
+},
+"f16f760d705": {
+"bang": "空气刘海"
+},
+"f17ee953bb8": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"f183050c129": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f192f2c75b3": {
+"bang": "空气刘海"
+},
+"f192f568573": {
+"bang": "空气刘海"
+},
+"f195e5b9197": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f195f7fc8d6": {
+"bang": "中分"
+},
+"f196fb19b74": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f199b6c2ed2": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f19dfaa6745": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f19e4b7935f": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f1a86ea4cc9": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f1a97fb39fc": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f1aae3c630a": {
+"bang": "中分"
+},
+"f1ab66ceb3c": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f1abc7a1ae5": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f1afb861ba3": {
+"bang": "空气刘海"
+},
+"f1bcefe667c": {
+"bang": "空气刘海"
+},
+"f1c38b95939": {
+"bang": "斜分"
+},
+"f1c39289008": {
+"bang": "中分"
+},
+"f1cc4f225d2": {
+"bang": "侧分"
+},
+"f1ccdcb539e": {
+"bang": "空气刘海"
+},
+"f1ceaad590c": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f1d2b855715": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f1dab3dabd1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"f1de83b5df8": {
+"bang": "斜分"
+},
+"f1e1aa8cabb": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f1e239fc6cc": {
+"bang": "斜分"
+},
+"f1e311bcb14": {
+"bang": "空气刘海"
+},
+"f1e32d8270a": {
+"bang": "空气刘海"
+},
+"f1e41ef37eb": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f1e4bfbea48": {
+"bang": "中分"
+},
+"f1e6b1dc163": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f1eaa9f7bcc": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f1eaf32c090": {
+"bang": "斜分"
+},
+"f1eb9d854f9": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f1ecf4fff7d": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f1ed10900bf": {
+"bang": "无刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "无刘海·直发",
+"up": false
+},
+"f1eddba38bd": {
+"bang": "空气刘海"
+},
+"f1eecb328bd": {
+"bang": "侧分"
+},
+"f1f629b1bc9": {
+"bang": "中分"
+},
+"f1f6494f1f7": {
+"bang": "中分"
+},
+"f1f68578259": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f1fba74f95e": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f1fc641fb67": {
+"bang": "斜分"
+},
+"f203a020b0d": {
+"bang": "空气刘海"
+},
+"f207391148e": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"f20b4f103de": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"f20db456b64": {
+"bang": "中分"
+},
+"f20dc9494f4": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f20f530f6d8": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f21367d8306": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f2137e9dc0f": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f214b89f425": {
+"bang": "斜分"
+},
+"f2172db14d3": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f2191f9051b": {
+"bang": "斜分",
+"form": "扎发",
+"form_raw": "盘发",
+"st": "斜分·扎发",
+"up": true
+},
+"f2199e525ae": {
+"bang": "斜分"
+},
+"f21f2af1a7c": {
+"bang": "中分"
+},
+"f22020569b8": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"f222107258e": {
+"bang": "斜分"
+},
+"f2255c83bb1": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f2317a2b677": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f231fb1e9e0": {
+"bang": "侧分"
+},
+"f2356360cf2": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f2393554c88": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f23c42e44ed": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f242b8eff26": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f253a8f51ba": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f253b28685e": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"f255bc2a6b4": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f2584d75c0e": {
+"bang": "空气刘海"
+},
+"f25ed91932b": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f26198f4ac8": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f264ca86165": {
+"bang": "无刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "无刘海·卷发",
+"up": false
+},
+"f269ecd6ca5": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f26b0e3f58f": {
+"bang": "中分"
+},
+"f26d29d2da6": {
+"bang": "中分"
+},
+"f27211b49a2": {
+"bang": "斜分"
+},
+"f27666685e7": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f2807a0411c": {
+"bang": "中分"
+},
+"f28311f21ad": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f2849d93014": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f28a27a180e": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f296c04b65a": {
+"bang": "斜分"
+},
+"f2994ee0869": {
+"bang": "中分"
+},
+"f29d601d95b": {
+"bang": "空气刘海"
+},
+"f2a1e9c5e05": {
+"bang": "空气刘海"
+},
+"f2a26328a48": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f2ad7fef354": {
+"bang": "斜分"
+},
+"f2ae7b5cb88": {
+"bang": "斜分"
+},
+"f2b231ba955": {
+"bang": "空气刘海"
+},
+"f2b40fe4ec2": {
+"bang": "中分"
+},
+"f2b7ca3f327": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f2b86990133": {
+"bang": "中分"
+},
+"f2ba5b01744": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f2bbecef297": {
+"bang": "斜分"
+},
+"f2bcf83c430": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f2c168f950c": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f2c390c9c46": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f2c5ab5b5ac": {
+"bang": "侧分"
+},
+"f2c956d36c0": {
+"bang": "无刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "无刘海·直发",
+"up": false
+},
+"f2cb17db9c5": {
+"bang": "中分"
+},
+"f2ceb57a390": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f2d2fcb6bff": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f2d39e438e0": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f2d41e81f5a": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f2da96ffee2": {
+"bang": "中分"
+},
+"f2dd1bdf93b": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f2e96e28248": {
+"bang": "空气刘海"
+},
+"f2f075fe050": {
+"bang": "空气刘海"
+},
+"f2f2393a5dc": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f2f38616a83": {
+"bang": "空气刘海"
+},
+"f2f3c3c90da": {
+"bang": "中分"
+},
+"f2fcd27e2e7": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f2fd36ee755": {
+"bang": "空气刘海"
+},
+"f30028855f9": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f304661d542": {
+"bang": "中分"
+},
+"f30ab70d4c9": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f30bcd661d6": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f3103ef7885": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f311772f2d7": {
+"bang": "侧分"
+},
+"f314c2d885b": {
+"bang": "中分"
+},
+"f315ada631c": {
+"bang": "侧分"
+},
+"f317b1ee385": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f31d6f04dbe": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f31fd3f3647": {
+"bang": "空气刘海"
+},
+"f325330ec04": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "齐刘海·直发",
+"up": false
+},
+"f3278a83f53": {
+"bang": "空气刘海"
+},
+"f3284f8593e": {
+"bang": "空气刘海"
+},
+"f32a8a97802": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f332978fdcf": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f33464f1e24": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f3378c647b3": {
+"bang": "空气刘海"
+},
+"f33a67f4f23": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f33b6ff4ec4": {
+"bang": "斜分"
+},
+"f33f6ba9e0f": {
+"bang": "中分"
+},
+"f341f32a914": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f344b5b519c": {
+"bang": "空气刘海"
+},
+"f3474671061": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f35050a06bc": {
+"bang": "侧分"
+},
+"f351b15b7cb": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f353cc80dd9": {
+"bang": "空气刘海"
+},
+"f355be00765": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f35f63f601b": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f3602343bb6": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f36462fce84": {
+"bang": "侧分"
+},
+"f364d683c6a": {
+"bang": "空气刘海"
+},
+"f3671d0805a": {
+"bang": "中分"
+},
+"f369a0f6043": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f36f4e0e944": {
+"bang": "斜分"
+},
+"f36fd4e0e6e": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f372f529c5c": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f37318d4aea": {
+"bang": "中分"
+},
+"f3760c03b8a": {
+"bang": "中分"
+},
+"f378e0f5540": {
+"bang": "空气刘海"
+},
+"f37aab902bc": {
+"bang": "中分"
+},
+"f37d0e9ed8c": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f386fb4c9f3": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f38c608c5d5": {
+"bang": "空气刘海"
+},
+"f38da74aa09": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f38f39acefd": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f39000f8b49": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f3909f759a9": {
+"bang": "无刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "无刘海·直发",
+"up": false
+},
+"f398464078f": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f39eafade6e": {
+"bang": "空气刘海"
+},
+"f3a5de9efc1": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f3a82512cd5": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f3b17c6d382": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f3b3410d50e": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f3b472338f8": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f3be9e20ae0": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f3bffd1fec2": {
+"bang": "中分"
+},
+"f3c005e09e3": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f3c24bd738d": {
+"bang": "中分"
+},
+"f3c4ac5de59": {
+"bang": "空气刘海"
+},
+"f3c55ef1889": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f3c99e0f0a2": {
+"bang": "空气刘海"
+},
+"f3cb09065fe": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f3cc2a987e0": {
+"bang": "中分"
+},
+"f3cc9d01015": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f3d31a16f6d": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f3d65318c6f": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f3d820bbf92": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"f3d9e8b4059": {
+"bang": "中分"
+},
+"f3de6cda22d": {
+"bang": "中分"
+},
+"f3dfe3010f9": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f3e47534e2c": {
+"bang": "中分"
+},
+"f3e65fcecb7": {
+"bang": "中分"
+},
+"f3e6e6a56fc": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f3ec2bbb234": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f3efda93de4": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f3f2a97e721": {
+"bang": "空气刘海"
+},
+"f3f5975dc6c": {
+"bang": "空气刘海"
+},
+"f403080f46a": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f4067ffa9c2": {
+"bang": "空气刘海"
+},
+"f409ba30cff": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f40d023d064": {
+"bang": "侧分"
+},
+"f40ecbd8770": {
+"bang": "中分"
+},
+"f411e07c61e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f415c02e66e": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f41a30abc1f": {
+"bang": "斜分"
+},
+"f41b7e509bf": {
+"bang": "斜分"
+},
+"f41c86b875f": {
+"bang": "中分"
+},
+"f41cc50c6a3": {
+"bang": "中分"
+},
+"f4240e58b3e": {
+"bang": "侧分"
+},
+"f427f63e8ea": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f42ce9a2bc1": {
+"bang": "空气刘海"
+},
+"f430a5d73be": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f431bfc1651": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"f4357f17775": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f43babec661": {
+"bang": "中分"
+},
+"f43e641c808": {
+"bang": "斜分"
+},
+"f440488284d": {
+"bang": "空气刘海"
+},
+"f44393a6845": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f445ecba1ed": {
+"bang": "中分"
+},
+"f446163aca9": {
+"bang": "侧分"
+},
+"f4471f498fc": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f44aae6b881": {
+"bang": "斜分"
+},
+"f44deb189fc": {
+"bang": "斜分"
+},
+"f44fcc0e8f1": {
+"bang": "中分"
+},
+"f4505b2d75d": {
+"bang": "中分",
+"form": "扎发",
+"form_raw": "盘发",
+"st": "中分·扎发",
+"up": true
+},
+"f45331033a1": {
+"bang": "空气刘海"
+},
+"f453823f0b7": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f45413c3ebc": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f4587be3525": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f45f1e8b9e7": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f463fd32bcb": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f464ea2dd15": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f46805994d3": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f46c4de8c55": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f46ed2c49b0": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f4775704dab": {
+"bang": "空气刘海"
+},
+"f47833d458c": {
+"bang": "中分"
+},
+"f47c90b6c2f": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f4829248e19": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f483bc746c1": {
+"bang": "空气刘海"
+},
+"f4861610446": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f48b3263e57": {
+"bang": "空气刘海"
+},
+"f493497a601": {
+"bang": "空气刘海"
+},
+"f493fb4a45f": {
+"bang": "斜分"
+},
+"f49585d101d": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"f49603e2bad": {
+"bang": "中分"
+},
+"f49716fde1a": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f499417bdbe": {
+"bang": "侧分"
+},
+"f4a0f8280db": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f4a30e35721": {
+"bang": "斜分"
+},
+"f4a8de12cf4": {
+"bang": "侧分"
+},
+"f4acd718faa": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f4b5491d6cc": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f4b555898f6": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"f4b67e18748": {
+"bang": "斜分"
+},
+"f4b7083011e": {
+"bang": "斜分"
+},
+"f4bac4de8bd": {
+"bang": "中分"
+},
+"f4bbbcbdbb1": {
+"bang": "碎刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "碎刘海·直发",
+"up": false
+},
+"f4bebb6c7ac": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f4c7fe54721": {
+"bang": "空气刘海"
+},
+"f4c82d04a90": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f4c8b51a72f": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f4cb94850ff": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f4cd11ab0d3": {
+"bang": "侧分"
+},
+"f4cfba2eedb": {
+"bang": "空气刘海"
+},
+"f4d008ca477": {
+"bang": "侧分"
+},
+"f4d5b52c298": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f4d8a7de913": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f4ddede2826": {
+"bang": "空气刘海"
+},
+"f4dea92e340": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f4e16c65bda": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f4e3570fd63": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f4eb1a912c8": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f4ec91c65df": {
+"bang": "斜分"
+},
+"f4f4a6dd0b2": {
+"bang": "空气刘海"
+},
+"f4f638cb4fa": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f4f6e59b281": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f4fa039b6b9": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f5008f2645b": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f503210bc15": {
+"bang": "中分"
+},
+"f50592ba25c": {
+"bang": "中分"
+},
+"f505b75519d": {
+"bang": "空气刘海"
+},
+"f5078a468a6": {
+"bang": "侧分"
+},
+"f509551f705": {
+"bang": "中分"
+},
+"f509b1b3b59": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f50e77177ad": {
+"bang": "中分"
+},
+"f5150bc38cc": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f5151b66914": {
+"bang": "空气刘海"
+},
+"f5159c2b75a": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f51a9fecdfb": {
+"bang": "空气刘海"
+},
+"f51c984eb07": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f5209faec95": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"f523bb7f08e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f527d924cb0": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f5283a019d1": {
+"bang": "中分"
+},
+"f528bf98c0f": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f52994452e8": {
+"bang": "斜分"
+},
+"f529a577a10": {
+"bang": "斜分"
+},
+"f53495df130": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"f53637d1adb": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"f539f0b7a85": {
+"bang": "中分"
+},
+"f53a6ebba11": {
+"bang": "侧分"
+},
+"f53fab5a5c5": {
+"bang": "空气刘海"
+},
+"f54056b2ad2": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f5435e8dac8": {
+"bang": "空气刘海"
+},
+"f54743cdb18": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f547c1a481c": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f549582a98f": {
+"bang": "碎刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "碎刘海·直发",
+"up": false
+},
+"f54a9997ece": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f54d0c62ce4": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f54e2d59188": {
+"bang": "空气刘海"
+},
+"f54f3483e87": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f55650fd0d7": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f557d56ffdc": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f559f4b5304": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f55a616c292": {
+"bang": "空气刘海"
+},
+"f55ca2dd4b1": {
+"bang": "空气刘海"
+},
+"f56026dc91d": {
+"bang": "中分"
+},
+"f566878981d": {
+"bang": "空气刘海"
+},
+"f5697797e8b": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"f56c82162c2": {
+"bang": "空气刘海"
+},
+"f56ca3d7745": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f579bd67608": {
+"bang": "空气刘海"
+},
+"f57a056b67c": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f57c322665e": {
+"bang": "空气刘海"
+},
+"f57ce4da919": {
+"bang": "空气刘海"
+},
+"f58315139b3": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f588eb9fc7e": {
+"bang": "空气刘海"
+},
+"f5895d83a3e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f58a482c946": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f58cc7042ee": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f5925bb05cf": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f59427e71e8": {
+"bang": "斜分"
+},
+"f595f590337": {
+"bang": "斜分"
+},
+"f59ef7a8d20": {
+"bang": "中分"
+},
+"f5a000c18de": {
+"bang": "空气刘海"
+},
+"f5a11a9251d": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"f5a2207aa15": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f5a55e71ae7": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f5ac972e2d5": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "齐刘海·直发",
+"up": false
+},
+"f5b0ab81d82": {
+"bang": "空气刘海"
+},
+"f5b1701b046": {
+"bang": "侧分"
+},
+"f5b498d5b8d": {
+"bang": "侧分"
+},
+"f5b75c58c3e": {
+"bang": "斜分"
+},
+"f5b7ae51261": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f5b869aab06": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "斜分·直发",
+"up": false
+},
+"f5b9cd1d96f": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f5ba92049d6": {
+"bang": "空气刘海"
+},
+"f5bcee464fe": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "侧分·直发",
+"up": false
+},
+"f5c03ea2dda": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f5c509608d4": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"f5c7fe857fb": {
+"bang": "空气刘海"
+},
+"f5cc09ccfd5": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f5d332e58a1": {
+"bang": "中分"
+},
+"f5d6915f5db": {
+"bang": "中分"
+},
+"f5d6f53e780": {
+"bang": "空气刘海"
+},
+"f5d9381d48d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f5ded338792": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f5e7ed01055": {
+"bang": "无刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "无刘海·直发",
+"up": false
+},
+"f5eb9be0868": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f5ee960f5f2": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f5f26c4b5dd": {
+"bang": "中分"
+},
+"f5f7ddd8ef5": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f5f851cf37b": {
+"bang": "空气刘海"
+},
+"f5fbdd36e72": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f6057b529c2": {
+"bang": "斜分"
+},
+"f6091f2e807": {
+"bang": "中分"
+},
+"f60ac052249": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f60d58a7cb5": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f612b60100e": {
+"bang": "中分"
+},
+"f613c12d08d": {
+"bang": "中分"
+},
+"f615d6ed8d2": {
+"bang": "侧分"
+},
+"f617a4c875c": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f620a4bc5fc": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f622579872b": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f6271a84f74": {
+"bang": "空气刘海"
+},
+"f628da92dcf": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f6367a98477": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f63a3cc38bb": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f63d7c8c68e": {
+"bang": "碎刘海",
+"form": "卷发",
+"form_raw": "螺旋烫",
+"st": "碎刘海·卷发",
+"up": false
+},
+"f640092bf21": {
+"bang": "中分"
+},
+"f6422b856ab": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f642ee8c7f7": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f6459568917": {
+"bang": "斜分"
+},
+"f64cf5295b2": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f655f760e43": {
+"bang": "中分"
+},
+"f6579990404": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f6591bc2142": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f65d502ff02": {
+"bang": "斜分"
+},
+"f65f591f3dc": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f66537dd108": {
+"bang": "斜分"
+},
+"f66bf283e21": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f674c7aac22": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f67a230e50d": {
+"bang": "斜分"
+},
+"f67b971b5fd": {
+"bang": "中分"
+},
+"f67bfd88229": {
+"bang": "斜分"
+},
+"f67d1dd928e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f68024374b0": {
+"bang": "侧分"
+},
+"f68249ce3e4": {
+"bang": "斜分"
+},
+"f682c3547d9": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f68a85506cc": {
+"bang": "空气刘海"
+},
+"f68d682d3d9": {
+"bang": "斜分"
+},
+"f692bf888bd": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f6940d7b2ee": {
+"bang": "空气刘海"
+},
+"f697c53c3d4": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f69e686f51b": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f6a39b1dbcc": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f6a7b45dd57": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f6ab53fc310": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"f6b369b80da": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f6b41763a71": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f6b509708cb": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"f6b59f87cb7": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f6b8cf77d3e": {
+"bang": "无刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "无刘海·直发",
+"up": false
+},
+"f6be467f189": {
+"bang": "侧分"
+},
+"f6bea195134": {
+"bang": "空气刘海"
+},
+"f6bf5d980b8": {
+"bang": "斜分",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "斜分·扎发",
+"up": true
+},
+"f6bfaa6f6c0": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f6c28357138": {
+"bang": "斜分"
+},
+"f6c4dcb7267": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f6c57b332c1": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f6c7c353747": {
+"bang": "中分"
+},
+"f6cfa484e2f": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f6dd325f3c0": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f6df2195b26": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f6df6a4febb": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f6e61c4cf0a": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f6e70614d06": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f6ef5ab4e45": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f6f0f386607": {
+"bang": "中分"
+},
+"f6fdb713620": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"f7019b8a37b": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f703d4eab7f": {
+"bang": "侧分"
+},
+"f7045a08216": {
+"bang": "中分"
+},
+"f70c60387b3": {
+"bang": "中分"
+},
+"f70dde02275": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f70df9b8529": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f7104ab9907": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f711376bc22": {
+"bang": "斜分"
+},
+"f713bd44b7f": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f7184768f81": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f71af5f1655": {
+"bang": "侧分"
+},
+"f71cf6eb4f4": {
+"bang": "空气刘海"
+},
+"f71f04248bc": {
+"bang": "侧分"
+},
+"f71f980dde3": {
+"bang": "碎刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "碎刘海·直发",
+"up": false
+},
+"f72a4c8c696": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f72bd1f9fb1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f72c17a77f6": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"f72de074a7e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f733ec426e7": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f733fbd561b": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f7340837f95": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f7487e79313": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f74a3ec8211": {
+"bang": "中分"
+},
+"f74dfcc817e": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f751f57cc4a": {
+"bang": "空气刘海"
+},
+"f752bb58883": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"f755f50e09e": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f759419d811": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f759e44089d": {
+"bang": "空气刘海"
+},
+"f75bfe971b5": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f75d4c6af77": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "齐刘海·直发",
+"up": false
+},
+"f75ed77d865": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f766c8ce0fe": {
+"bang": "中分"
+},
+"f76837568d7": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f76cf146a83": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f7708a8905d": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f7729affb93": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"f77b96496ee": {
+"bang": "中分"
+},
+"f77f5471ec2": {
+"bang": "中分"
+},
+"f77f7cdfc0d": {
+"bang": "中分"
+},
+"f7824fcd574": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f7834ab30e1": {
+"bang": "斜分"
+},
+"f78726fd7f3": {
+"bang": "斜分"
+},
+"f787d00c77d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f788b1333df": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f789654883d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f78c6dbda05": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f78ea3d30e8": {
+"bang": "中分"
+},
+"f7915deffc1": {
+"bang": "斜分"
+},
+"f795a74f2f1": {
+"bang": "中分"
+},
+"f797062ee95": {
+"bang": "空气刘海"
+},
+"f79df94f866": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f7a1f3d3fc0": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f7a895f8f75": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f7b6b7540cd": {
+"bang": "空气刘海"
+},
+"f7c34a124c2": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f7c44467c66": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"f7c46eba5d1": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f7c79a59c44": {
+"bang": "斜分"
+},
+"f7c88b1c1af": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f7c9e4db917": {
+"bang": "中分"
+},
+"f7cd36608c1": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "齐刘海·直发",
+"up": false
+},
+"f7d025367cf": {
+"bang": "斜分"
+},
+"f7d1449efae": {
+"bang": "侧分"
+},
+"f7d4b14bc3a": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f7d5c2b329d": {
+"bang": "空气刘海"
+},
+"f7dc3db52da": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f7dd71e6af7": {
+"bang": "中分"
+},
+"f7ddede1c3d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f7e27fc5ec3": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f7e67f9d223": {
+"bang": "空气刘海"
+},
+"f7e87b97497": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f7ec075fa58": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f7ef1afa557": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f7f0fd32fb7": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f7f25335c7c": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f7f2af142f1": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f7f32fd10f2": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f7f35ecd684": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f7f4be0fd8b": {
+"bang": "侧分"
+},
+"f7fd04fd917": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f7fd1b732e2": {
+"bang": "斜分"
+},
+"f8001953458": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"f80070d5235": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f804db419c7": {
+"bang": "斜分",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "斜分·扎发",
+"up": true
+},
+"f8076a1ba2b": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f80cec0fda6": {
+"bang": "空气刘海"
+},
+"f80ea1299a9": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f812c7a4860": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f8145c25d7c": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f81a20b9efa": {
+"bang": "侧分"
+},
+"f81cedf1a07": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"f81ef92a5e3": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f82336b7e54": {
+"bang": "中分"
+},
+"f825b9f7f6a": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f827c0bbf71": {
+"bang": "中分"
+},
+"f82f724f5dc": {
+"bang": "中分"
+},
+"f8334ec4949": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f8340c7d261": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f834b0fd7bc": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f8359ce9221": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f8364b69040": {
+"bang": "斜分"
+},
+"f836d66b1f4": {
+"bang": "中分"
+},
+"f83bf554a08": {
+"bang": "空气刘海"
+},
+"f83e507b3f3": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f8410316209": {
+"bang": "空气刘海"
+},
+"f846e74fbd5": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f84730cfbd0": {
+"bang": "斜分"
+},
+"f850519d0fd": {
+"bang": "侧分"
+},
+"f855dba3b6c": {
+"bang": "侧分",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "侧分·扎发",
+"up": true
+},
+"f85d0e91991": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f85d730bce2": {
+"bang": "空气刘海"
+},
+"f8674c23270": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"f867f0e69bc": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f86cb5e3fe0": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"f86edd8c1bb": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f87391c072c": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"f877ca0fa86": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f87b6f88b79": {
+"bang": "斜分"
+},
+"f87e08d93cb": {
+"bang": "空气刘海"
+},
+"f87f2b99ddb": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f87f3ec61f9": {
+"bang": "中分"
+},
+"f87f98627f9": {
+"bang": "空气刘海"
+},
+"f8804eebe44": {
+"bang": "中分"
+},
+"f883c726c30": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f8852799dcb": {
+"bang": "侧分"
+},
+"f88aab03eb4": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f88c0a59d65": {
+"bang": "空气刘海"
+},
+"f88db6f585b": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f88e460d046": {
+"bang": "斜分"
+},
+"f8938dff7f9": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"f8962628106": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f89b7fe3f5e": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f89f954a015": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f8a0a781403": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f8a2140ddf0": {
+"bang": "中分"
+},
+"f8a214669b3": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"f8a2ce24037": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f8a43da00e6": {
+"bang": "斜分"
+},
+"f8a690ad95d": {
+"bang": "斜分"
+},
+"f8a8f28bdc9": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f8ac622520d": {
+"bang": "中分"
+},
+"f8b3a40b67d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f8b4db85ffd": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f8b609a5d79": {
+"bang": "中分"
+},
+"f8bb3566ef2": {
+"bang": "中分"
+},
+"f8bcb4bf995": {
+"bang": "中分"
+},
+"f8c4250b164": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f8c80cf3fc8": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"f8d54516a55": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f8d90709326": {
+"bang": "斜分"
+},
+"f8dadf751e1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f8dc66ce373": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"f8dce8b3172": {
+"bang": "斜分"
+},
+"f8dd3e0ddf0": {
+"bang": "空气刘海"
+},
+"f8dfe98824d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f8e15d75fc7": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f8e5a155187": {
+"bang": "空气刘海"
+},
+"f8ebdbeb6b7": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"f8edb48c714": {
+"bang": "斜分"
+},
+"f8ef1f742be": {
+"bang": "空气刘海"
+},
+"f8efa399e8f": {
+"bang": "无刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "无刘海·直发",
+"up": false
+},
+"f8f6bb4bab1": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f8f80925722": {
+"bang": "侧分"
+},
+"f8f94c6c628": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f8fbf8c0661": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "斜分·直发",
+"up": false
+},
+"f8fd4007679": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f90052d28c8": {
+"bang": "斜分"
+},
+"f900d2d864a": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f904638b60d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f90757f5ca1": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f90f733d474": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f9110d1f3fa": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "斜分·直发",
+"up": false
+},
+"f9128f28c11": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f91ce671038": {
+"bang": "斜分"
+},
+"f91f110e136": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f91fa7963d3": {
+"bang": "空气刘海"
+},
+"f9231eb0370": {
+"bang": "斜分"
+},
+"f924e25c00a": {
+"bang": "中分"
+},
+"f92844c9f8a": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f92a97560b2": {
+"bang": "空气刘海"
+},
+"f92e5f9f72b": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f93399479c6": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f9365a1db62": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f9371e14058": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f93928c32e8": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f93d5803240": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "斜分·直发",
+"up": false
+},
+"f9403d4a104": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f94044afec8": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f9414b7b213": {
+"bang": "斜分"
+},
+"f9424140f2c": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f9441a9e34a": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f94a917e512": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"f94caeecc07": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f9527c353e6": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f9547d03d2a": {
+"bang": "空气刘海"
+},
+"f955e4b455b": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f95683cdcf1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f958051bea4": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"f95a254ad0e": {
+"bang": "中分"
+},
+"f964b366601": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"f9667c01d72": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f9686b04473": {
+"bang": "斜分"
+},
+"f96ce82b836": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f970a800f96": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f9714f76e38": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"f975b3c2279": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"f9787eb136b": {
+"bang": "侧分"
+},
+"f97be8b4d0a": {
+"bang": "空气刘海"
+},
+"f97f327c362": {
+"bang": "侧分"
+},
+"f984eba56bf": {
+"bang": "侧分",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "侧分·扎发",
+"up": true
+},
+"f984f12ae9d": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f987a44d88e": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f9940885693": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"f9a82c9b4e8": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f9a9339afc1": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f9b0919924c": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"f9b7116ce86": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f9bce955c28": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"f9be9b84367": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"f9bec34e254": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f9c4277fe1f": {
+"bang": "侧分"
+},
+"f9c75fc6195": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"f9c9e5367bf": {
+"bang": "斜分"
+},
+"f9cbc51222b": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"f9ceb0dff64": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f9d29245455": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "斜分·直发",
+"up": false
+},
+"f9d583dc59e": {
+"bang": "无刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "无刘海·直发",
+"up": false
+},
+"f9d72de9d3f": {
+"bang": "斜分"
+},
+"f9d7319e5a0": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"f9db0bfee33": {
+"bang": "斜分"
+},
+"f9dc6a7b077": {
+"bang": "中分"
+},
+"f9dca98a655": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f9dd635f19d": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "螺旋烫",
+"st": "空气刘海·卷发",
+"up": false
+},
+"f9e17f0a804": {
+"bang": "侧分"
+},
+"f9e237c8f5e": {
+"bang": "中分"
+},
+"f9e68af7fea": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"f9e8592ce49": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"f9e88c09d18": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"f9eac483dd3": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"f9f5c9d08c3": {
+"bang": "碎刘海",
+"form": "扎发",
+"form_raw": "盘发",
+"st": "碎刘海·扎发",
+"up": true
+},
+"f9f5edaa918": {
+"bang": "空气刘海"
+},
+"f9f97a8da01": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"f9fc946d3b6": {
+"bang": "空气刘海"
+},
+"f9ff64d8416": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fa01701288d": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fa01d1ffdac": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fa01e8848d3": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fa059d8cb53": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fa05bf5387c": {
+"bang": "斜分"
+},
+"fa0d6ccf248": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"fa0ee365ca0": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"fa114fe2b17": {
+"bang": "斜分"
+},
+"fa14285f0b4": {
+"bang": "斜分"
+},
+"fa1477ba694": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"fa1864b2498": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"fa1aa480dbf": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fa1b4c28531": {
+"bang": "空气刘海"
+},
+"fa1bc4e02c5": {
+"bang": "中分"
+},
+"fa22abcd1b2": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fa2a9730ad1": {
+"bang": "斜分"
+},
+"fa2ab2f7303": {
+"bang": "中分"
+},
+"fa2df064ba8": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"fa35e50b082": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"fa385d231b0": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fa3b3380bc9": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"fa3f83c15f1": {
+"bang": "空气刘海"
+},
+"fa4099a1525": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "斜分·直发",
+"up": false
+},
+"fa42eb7e8f5": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"fa439809660": {
+"bang": "无刘海",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "无刘海·扎发",
+"up": true
+},
+"fa4929d304b": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fa4b3556310": {
+"bang": "中分"
+},
+"fa4dc7dba16": {
+"bang": "空气刘海"
+},
+"fa5073033de": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"fa51362c487": {
+"bang": "空气刘海"
+},
+"fa51795b405": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fa566077a04": {
+"bang": "中分"
+},
+"fa61af1b807": {
+"bang": "空气刘海"
+},
+"fa65ce2bea2": {
+"bang": "斜分"
+},
+"fa6a1496171": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "螺旋烫",
+"st": "中分·卷发",
+"up": false
+},
+"fa6cdde29e0": {
+"bang": "中分"
+},
+"fa71b8e5982": {
+"bang": "斜分"
+},
+"fa7262f412a": {
+"bang": "空气刘海"
+},
+"fa749724ef0": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"fa795c44fd3": {
+"bang": "空气刘海",
+"form": "扎发",
+"form_raw": "丸子头",
+"st": "空气刘海·扎发",
+"up": true
+},
+"fa798888771": {
+"bang": "空气刘海"
+},
+"fa7a9787617": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fa7afa97de4": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"fa7afc61d10": {
+"bang": "侧分"
+},
+"fa7bad2a401": {
+"bang": "侧分"
+},
+"fa7ceabff08": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fa82db2b3e6": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"fa837d6aa8e": {
+"bang": "侧分"
+},
+"fa89e192ef7": {
+"bang": "斜分"
+},
+"fa8b838d8c8": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"fa8d4b0eed2": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "斜分·直发",
+"up": false
+},
+"fa90630258e": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fa90d975299": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"fa9a1e3b556": {
+"bang": "中分"
+},
+"fa9cf1ec9d5": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"faa2ac58cb3": {
+"bang": "中分"
+},
+"faa828a6bd3": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"faaef64f5bc": {
+"bang": "斜分"
+},
+"fab36beac51": {
+"bang": "中分"
+},
+"fab4fa56476": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fabda96af65": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"fabe5086323": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fabfd7db09a": {
+"bang": "侧分"
+},
+"fac784f7869": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"fac96077717": {
+"bang": "斜分"
+},
+"facc2ec1026": {
+"bang": "中分"
+},
+"fad72eb0f03": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fada714cb40": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"fadaf000d69": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fadb03b808f": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"fadbce038c1": {
+"bang": "侧分"
+},
+"fade63e42ca": {
+"bang": "侧分"
+},
+"fadf0621d5c": {
+"bang": "斜分"
+},
+"fae03d96d95": {
+"bang": "斜分"
+},
+"faea1e5d287": {
+"bang": "斜分"
+},
+"faec0c6310e": {
+"bang": "中分"
+},
+"faef804616b": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"faf6491d6ae": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fafa37b773f": {
+"bang": "中分"
+},
+"fafb180941a": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"fafbb3b76ab": {
+"bang": "中分"
+},
+"fafd457d4fd": {
+"bang": "中分"
+},
+"fb0053334da": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fb028dc000b": {
+"bang": "斜分"
+},
+"fb040566b15": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fb06a29d253": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fb14f9beb65": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fb18208d42e": {
+"bang": "空气刘海"
+},
+"fb1a5b3a5e5": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "斜分·直发",
+"up": false
+},
+"fb1b1228444": {
+"bang": "斜分"
+},
+"fb1c16b91ec": {
+"bang": "侧分"
+},
+"fb1c83b1c5e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"fb1ea387e83": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"fb2089993cd": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"fb22b0afedf": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fb23e18a0e7": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"fb2571af3d1": {
+"bang": "斜分"
+},
+"fb257d9279b": {
+"bang": "侧分"
+},
+"fb2c9083ba1": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"fb35746830d": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fb35cf2a809": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fb3664570b0": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"fb3719d7466": {
+"bang": "齐刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "齐刘海·卷发",
+"up": false
+},
+"fb37995090c": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"fb40d73900f": {
+"bang": "空气刘海"
+},
+"fb41e2f5ca4": {
+"bang": "空气刘海"
+},
+"fb4297a524d": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"fb4f38de4d4": {
+"bang": "空气刘海"
+},
+"fb523a4c1ce": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"fb526ab6573": {
+"bang": "空气刘海"
+},
+"fb5fcca3e0d": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"fb5fccf7f24": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "斜分·直发",
+"up": false
+},
+"fb611c85402": {
+"bang": "中分"
+},
+"fb63bd3f6c6": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"fb63f3efe9e": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"fb6d89cd5e9": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fb764a935d3": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"fb76fc17c87": {
+"bang": "无刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "无刘海·直发",
+"up": false
+},
+"fb799e496e7": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"fb79d405a51": {
+"bang": "空气刘海"
+},
+"fb7ff1a4eab": {
+"bang": "中分"
+},
+"fb8bd095077": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"fb91e715311": {
+"bang": "空气刘海"
+},
+"fb92711a977": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"fb946daf3f4": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"fb96019ce0c": {
+"bang": "空气刘海"
+},
+"fb994bece07": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"fb9ba9f310e": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"fb9ce3c63c9": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fb9e5e8d08d": {
+"bang": "空气刘海"
+},
+"fba19a95797": {
+"bang": "中分"
+},
+"fba298d2073": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"fba3585a203": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"fba932661e8": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fbb27eb8000": {
+"bang": "斜分"
+},
+"fbb2cdcd5b8": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"fbb3f167ec2": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fbb77c50896": {
+"bang": "斜分"
+},
+"fbbabdf581f": {
+"bang": "中分"
+},
+"fbbc1ce35fc": {
+"bang": "中分"
+},
+"fbbefe5ff5a": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"fbc709c8f23": {
+"bang": "空气刘海"
+},
+"fbc8e02bf16": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"fbc913fa8c5": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fbce8d67ec9": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fbd33a87ecd": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "齐刘海·直发",
+"up": false
+},
+"fbd97e9b0d0": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "空气刘海·直发",
+"up": false
+},
+"fbe4126bdd7": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "齐刘海·直发",
+"up": false
+},
+"fbe68e9d974": {
+"bang": "斜分",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "斜分·扎发",
+"up": true
+},
+"fbe737c1d29": {
+"bang": "中分"
+},
+"fbe8fbda15a": {
+"bang": "斜分"
+},
+"fbee3d4db27": {
+"bang": "中分"
+},
+"fbeeca14012": {
+"bang": "空气刘海"
+},
+"fbf3296dde8": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"fbf358e9978": {
+"bang": "中分"
+},
+"fbfb4a1dbac": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fbfcfe831f4": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"fc00284055f": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fc04778de8f": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fc0b0ea5a25": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"fc0bb7f6f1b": {
+"bang": "空气刘海"
+},
+"fc0f6c991ca": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"fc144bd651c": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fc152f72c07": {
+"bang": "空气刘海"
+},
+"fc1734323fd": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"fc19ed0a366": {
+"bang": "空气刘海"
+},
+"fc1b05d72df": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fc20b91b0f5": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fc22b375893": {
+"bang": "斜分"
+},
+"fc2377f9ede": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "齐刘海·直发",
+"up": false
+},
+"fc24943ff51": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"fc257a13f66": {
+"bang": "空气刘海"
+},
+"fc2772f9eb7": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"fc277b817ad": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"fc2b19947ec": {
+"bang": "空气刘海"
+},
+"fc3fd917927": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"fc3fe109dec": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"fc3ffd2fed9": {
+"bang": "斜分"
+},
+"fc4548540b1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fc45fdd2415": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"fc46ff97018": {
+"bang": "空气刘海"
+},
+"fc55248f8ef": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"fc61e793a16": {
+"bang": "空气刘海"
+},
+"fc67564b985": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fc67dae140d": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"fc6b10ac6ff": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"fc7052bda70": {
+"bang": "侧分"
+},
+"fc7390a1056": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"fc75d4070c9": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"fc75de77cff": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"fc792ceed89": {
+"bang": "中分"
+},
+"fc798a30f39": {
+"bang": "空气刘海"
+},
+"fc7bd65b7ed": {
+"bang": "侧分"
+},
+"fc80d892f38": {
+"bang": "中分"
+},
+"fc81e95f253": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fc82fcbeb33": {
+"bang": "侧分"
+},
+"fc842dc0aaa": {
+"bang": "斜分"
+},
+"fc871148e8e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fc87aed2ce1": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"fc8907009e9": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fc9086dedbb": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fc943690f2e": {
+"bang": "空气刘海"
+},
+"fc967c569fc": {
+"bang": "空气刘海"
+},
+"fc9732efdfb": {
+"bang": "空气刘海"
+},
+"fca33f6e538": {
+"bang": "斜分"
+},
+"fca60c2e02f": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"fca6d906a22": {
+"bang": "侧分"
+},
+"fcac0bab2dd": {
+"bang": "空气刘海"
+},
+"fcb065e096b": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fcb2293f145": {
+"bang": "空气刘海"
+},
+"fcb592f84b5": {
+"bang": "中分"
+},
+"fcb6ba5c1b1": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fcc385f4fe3": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fcce3308273": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"fcce3fd3186": {
+"bang": "中分"
+},
+"fcce7c003e7": {
+"bang": "中分"
+},
+"fccef0a2ee8": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"fcd11f41402": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"fcd20497037": {
+"bang": "中分"
+},
+"fcd36b3266e": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"fcd71380d23": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"fcdde173e27": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"fcdf0106d0e": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"fce30e50578": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fce63832579": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"fcee41f3031": {
+"bang": "中分"
+},
+"fcf8c8dcdc5": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fcfe47092e7": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fcff8c8c71c": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "直发",
+"st": "侧分·直发",
+"up": false
+},
+"fd02c2f2cf2": {
+"bang": "斜分"
+},
+"fd03a4b50e9": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "斜分·直发",
+"up": false
+},
+"fd072cc29cc": {
+"bang": "空气刘海"
+},
+"fd0bc3f6cdb": {
+"bang": "碎刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "碎刘海·卷发",
+"up": false
+},
+"fd0c0ffdc56": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fd0c80f2ce1": {
+"bang": "中分"
+},
+"fd0ed1173aa": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fd15838a8b2": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"fd18170c3a9": {
+"bang": "侧分"
+},
+"fd1cd9d541e": {
+"bang": "空气刘海"
+},
+"fd21e3f9118": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fd2238cae24": {
+"bang": "中分"
+},
+"fd247b01f7b": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"fd2551202a3": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"fd27018a131": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"fd2777813cd": {
+"bang": "空气刘海"
+},
+"fd2788c9697": {
+"bang": "空气刘海"
+},
+"fd284166f1b": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"fd2ac332232": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fd2c60d58ee": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fd2eced68d1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fd2f4dc0b94": {
+"bang": "中分"
+},
+"fd369856da3": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"fd371d83444": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fd3c34c9432": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"fd3f3ec700e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fd417f3c04d": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"fd4b9eb34ad": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"fd4bf4ba6d3": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"fd50332e9e3": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fd507a80e00": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"fd544daec6f": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fd56abd6bf6": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fd5ba421f4e": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"fd5bbc2dacf": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "齐刘海·直发",
+"up": false
+},
+"fd5cfb81b54": {
+"bang": "空气刘海"
+},
+"fd5dfeef235": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"fd5f4420e19": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"fd5f7ce0449": {
+"bang": "斜分"
+},
+"fd666d5271b": {
+"bang": "斜分"
+},
+"fd66b696d66": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"fd6c450b7d2": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "侧分·直发",
+"up": false
+},
+"fd6ee46195d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fd77b4dfe0c": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"fd7860983a3": {
+"bang": "空气刘海"
+},
+"fd7e5707891": {
+"bang": "空气刘海"
+},
+"fd7ef8a491f": {
+"bang": "斜分"
+},
+"fd86609ce0a": {
+"bang": "斜分"
+},
+"fd86db4a3bf": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"fd91f40b450": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fd96cc8fc65": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "侧分·直发",
+"up": false
+},
+"fd97f9b1d2a": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fd9ad522d16": {
+"bang": "侧分"
+},
+"fd9c4e4d743": {
+"bang": "空气刘海"
+},
+"fd9f3c5f9ff": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"fda149c8c21": {
+"bang": "空气刘海"
+},
+"fda5d4ba9cb": {
+"bang": "空气刘海"
+},
+"fdaabf3878e": {
+"bang": "中分"
+},
+"fdab0a68755": {
+"bang": "碎刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "碎刘海·直发",
+"up": false
+},
+"fdb65769e10": {
+"bang": "碎刘海",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "碎刘海·扎发",
+"up": true
+},
+"fdb809439c1": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "齐刘海·直发",
+"up": false
+},
+"fdb826a39e8": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "侧分·直发",
+"up": false
+},
+"fdba95c5604": {
+"bang": "斜分"
+},
+"fdbb1440454": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"fdbb692f387": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fdbcd004ebc": {
+"bang": "中分"
+},
+"fdbf46986b9": {
+"bang": "斜分",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "斜分·扎发",
+"up": true
+},
+"fdc0b478d89": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fdcde7c111a": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "侧分·直发",
+"up": false
+},
+"fdd10a9d8bb": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"fdd1db4b715": {
+"bang": "空气刘海"
+},
+"fdd23f4e52c": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fdd6144f725": {
+"bang": "空气刘海"
+},
+"fdd71e212dd": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"fddadb7ea33": {
+"bang": "斜分"
+},
+"fddd73b2ac2": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fde00cc728a": {
+"bang": "斜分"
+},
+"fde570da8dc": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fde741a6292": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"fde86c84b86": {
+"bang": "空气刘海"
+},
+"fde99093332": {
+"bang": "空气刘海"
+},
+"fdf3542ac59": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"fdf4191bffc": {
+"bang": "空气刘海"
+},
+"fdfd6575c8d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fdfe475f0b4": {
+"bang": "空气刘海"
+},
+"fdfed6089a1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fe04d692187": {
+"bang": "空气刘海"
+},
+"fe059c70387": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"fe066ebc258": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fe08e4436b9": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fe09b54e79b": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fe0c5f18f06": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"fe0dc8fc40c": {
+"bang": "斜分"
+},
+"fe0ed6ce7d8": {
+"bang": "空气刘海"
+},
+"fe119d0e6bb": {
+"bang": "中分",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "中分·扎发",
+"up": true
+},
+"fe16a7cbd42": {
+"bang": "中分"
+},
+"fe1b0b63a01": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"fe1ec85ce40": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fe1f76d2a54": {
+"bang": "空气刘海"
+},
+"fe2490affba": {
+"bang": "中分",
+"form": "扎发",
+"form_raw": "盘发",
+"st": "中分·扎发",
+"up": true
+},
+"fe25edbae95": {
+"bang": "空气刘海"
+},
+"fe261074b8c": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"fe2a728ca47": {
+"bang": "碎刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "碎刘海·直发",
+"up": false
+},
+"fe2d2c243b3": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"fe2f1934a9c": {
+"bang": "侧分"
+},
+"fe301557cbc": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fe34039a953": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fe3436efaa9": {
+"bang": "中分"
+},
+"fe38d9a7a54": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fe395dfeed7": {
+"bang": "斜分"
+},
+"fe396558c35": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"fe3af7b3247": {
+"bang": "中分"
+},
+"fe4034b0187": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fe41176fc33": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"fe43afb65a6": {
+"bang": "碎刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "碎刘海·直发",
+"up": false
+},
+"fe482fe6229": {
+"bang": "中分"
+},
+"fe49ec20571": {
+"bang": "空气刘海"
+},
+"fe4cb81974d": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"fe54d32f191": {
+"bang": "中分"
+},
+"fe55fb13922": {
+"bang": "碎刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "碎刘海·直发",
+"up": false
+},
+"fe56ca57813": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fe59445dc8b": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"fe5d9cb6052": {
+"bang": "中分"
+},
+"fe62f703595": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "斜分·直发",
+"up": false
+},
+"fe632ad5ca4": {
+"bang": "中分"
+},
+"fe64682e03f": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fe6541401ec": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"fe6812d5153": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"fe68b0259da": {
+"bang": "斜分"
+},
+"fe6c1bc5a3f": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "斜分·直发",
+"up": false
+},
+"fe6f0e952fb": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fe6f92ae63f": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "螺旋烫",
+"st": "中分·卷发",
+"up": false
+},
+"fe719f38872": {
+"bang": "侧分"
+},
+"fe71cbbadf0": {
+"bang": "中分"
+},
+"fe76087c76c": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"fe7a9bf4057": {
+"bang": "中分"
+},
+"fe828031873": {
+"bang": "中分",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "中分·扎发",
+"up": true
+},
+"fe840f29a5b": {
+"bang": "斜分"
+},
+"fe915ff91ed": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"fe93062ca72": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"fe950e617ad": {
+"bang": "斜分"
+},
+"fe9a2eab87b": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"fe9b64bd26a": {
+"bang": "中分"
+},
+"fea710e8cfa": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"fea9f61b7dc": {
+"bang": "无刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "无刘海·直发",
+"up": false
+},
+"feabf5f8e25": {
+"bang": "斜分"
+},
+"feacd72662f": {
+"bang": "中分"
+},
+"feb153e7fdb": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"feb3da8809b": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"feb6c66e825": {
+"bang": "中分"
+},
+"febd5a09a16": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"febf9674ac4": {
+"bang": "中分"
+},
+"fec2e268625": {
+"bang": "空气刘海"
+},
+"fec53662d01": {
+"bang": "中分"
+},
+"fec86043dcc": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"fecbb82610c": {
+"bang": "斜分"
+},
+"fed20d658f4": {
+"bang": "空气刘海"
+},
+"fed345cd9bd": {
+"bang": "空气刘海"
+},
+"fed8bb18cc9": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"fed933ecf8a": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"fedfa9f7735": {
+"bang": "斜分"
+},
+"fef2b96ff97": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fef9a9ca82f": {
+"bang": "空气刘海"
+},
+"fefca621497": {
+"bang": "斜分"
+},
+"ff00c737cd9": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"ff012a3b8d3": {
+"bang": "中分"
+},
+"ff065c5be6b": {
+"bang": "中分",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "中分·扎发",
+"up": true
+},
+"ff0a02acb7d": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"ff0bd91a441": {
+"bang": "空气刘海"
+},
+"ff0caca49ae": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"ff112c03a21": {
+"bang": "空气刘海"
+},
+"ff147050c4e": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "一刀切",
+"st": "中分·直发",
+"up": false
+},
+"ff1eac7b290": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"ff1fe1b3928": {
+"bang": "中分"
+},
+"ff259c695b9": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"ff297594750": {
+"bang": "斜分"
+},
+"ff2b394f63f": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"ff35ac041f1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"ff39b03654b": {
+"bang": "斜分"
+},
+"ff3e2435d66": {
+"bang": "中分"
+},
+"ff4712cf380": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"ff474914a3e": {
+"bang": "侧分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "侧分·卷发",
+"up": false
+},
+"ff47e9094a3": {
+"bang": "中分"
+},
+"ff48e897d49": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"ff4c248b811": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"ff50c43cd8d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"ff57496a01e": {
+"bang": "碎刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "碎刘海·直发",
+"up": false
+},
+"ff5a2fe31d3": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"ff5fadcca9f": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"ff65c682b3f": {
+"bang": "侧分"
+},
+"ff681e06f28": {
+"bang": "斜分"
+},
+"ff6865a4194": {
+"bang": "侧分"
+},
+"ff750342a10": {
+"bang": "无刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "无刘海·卷发",
+"up": false
+},
+"ff7be119814": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"ff7ef42aa9b": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"ff8762180ec": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"ff8d546961f": {
+"bang": "空气刘海"
+},
+"ff9674679f8": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"ff968bec047": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"ff99e2b582d": {
+"bang": "空气刘海"
+},
+"ff99f6cce03": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"ffa07416073": {
+"bang": "中分"
+},
+"ffa1e51d056": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"ffa35fbf2a6": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "侧分·直发",
+"up": false
+},
+"ffa413d39ba": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"ffa826a30d1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"ffaba8521b2": {
+"bang": "中分"
+},
+"ffac995bae1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"ffadc16064c": {
+"bang": "空气刘海"
+},
+"ffb0a9cec14": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"ffb0cfad082": {
+"bang": "侧分"
+},
+"ffb2b3d92d7": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"ffb2e91d7b3": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"ffb69f357ef": {
+"bang": "空气刘海"
+},
+"ffbda22acb4": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"ffc01c32c22": {
+"bang": "中分"
+},
+"ffc08961861": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"ffc2179c3cb": {
+"bang": "空气刘海"
+},
+"ffca9333176": {
+"bang": "中分"
+},
+"ffd00a26731": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"ffd31c1bb9f": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"ffd50b11c15": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"ffd5e1be7f6": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "齐刘海·直发",
+"up": false
+},
+"ffd645c270d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"ffd8168efa0": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"ffd9adb168d": {
+"bang": "侧分"
+},
+"ffdda7852b3": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"ffde08c58a0": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"ffe8b0807b0": {
+"bang": "空气刘海"
+},
+"ffedcd53b93": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"fff94623ab5": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"fffdef5e043": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"ffff16f4e35": {
+"bang": "空气刘海"
+},
+"ffffdec62b9": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"h-f000a1c4200": {
+"bang": "中分"
+},
+"h-f000fa12e8d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f002475397d": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"h-f00caf968d5": {
+"bang": "空气刘海"
+},
+"h-f014adf6c53": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f01adeae4ad": {
+"bang": "中分"
+},
+"h-f01d89535c5": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f01dd5f818e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f02920397d9": {
+"bang": "空气刘海"
+},
+"h-f02977ebdcb": {
+"bang": "空气刘海"
+},
+"h-f029a34a679": {
+"bang": "空气刘海"
+},
+"h-f03337617f6": {
+"bang": "斜分"
+},
+"h-f038d46a871": {
+"bang": "空气刘海"
+},
+"h-f041ee5b0fd": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f042429bfb7": {
+"bang": "斜分"
+},
+"h-f043d620012": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f0457e14faa": {
+"bang": "中分"
+},
+"h-f05f855023c": {
+"bang": "斜分"
+},
+"h-f069bb87789": {
+"bang": "空气刘海"
+},
+"h-f06e6c1eadf": {
+"bang": "斜分"
+},
+"h-f06fa3df594": {
+"bang": "中分"
+},
+"h-f0700e56c83": {
+"bang": "空气刘海"
+},
+"h-f08cf714921": {
+"bang": "空气刘海"
+},
+"h-f0937d9bc47": {
+"bang": "斜分"
+},
+"h-f09ab713d45": {
+"bang": "中分"
+},
+"h-f0aa1eb7ff9": {
+"bang": "空气刘海"
+},
+"h-f0b30909a2a": {
+"bang": "空气刘海"
+},
+"h-f0b815b84f1": {
+"bang": "中分"
+},
+"h-f0bab310679": {
+"bang": "中分"
+},
+"h-f0bdab9946c": {
+"bang": "中分"
+},
+"h-f0c0300a79d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f0c4cb30263": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"h-f0cab72f7a5": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-f0caff0d8b2": {
+"bang": "齐刘海"
+},
+"h-f0cefe3f7f3": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "直发",
+"st": "侧分·直发",
+"up": false
+},
+"h-f0d5478521c": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f0e0c59fdc4": {
+"bang": "空气刘海"
+},
+"h-f0e996f7ae1": {
+"bang": "空气刘海"
+},
+"h-f0ea4765df0": {
+"bang": "中分"
+},
+"h-f0ed328cb48": {
+"bang": "空气刘海"
+},
+"h-f0f2ab70e92": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "齐刘海·直发",
+"up": false
+},
+"h-f0f60d4ec73": {
+"bang": "斜分"
+},
+"h-f1214ac9254": {
+"bang": "中分"
+},
+"h-f121851bf89": {
+"bang": "斜分"
+},
+"h-f124c6f2079": {
+"bang": "侧分"
+},
+"h-f1273c36b1d": {
+"bang": "空气刘海"
+},
+"h-f128f44ea0b": {
+"bang": "中分"
+},
+"h-f1319c5c414": {
+"bang": "中分"
+},
+"h-f134ec4bbeb": {
+"bang": "空气刘海"
+},
+"h-f1359b46252": {
+"bang": "斜分"
+},
+"h-f13732eb704": {
+"bang": "中分"
+},
+"h-f1401f1f845": {
+"bang": "中分"
+},
+"h-f14592dc879": {
+"bang": "空气刘海"
+},
+"h-f149b2b1f8b": {
+"bang": "空气刘海"
+},
+"h-f14bde4965d": {
+"bang": "空气刘海"
+},
+"h-f15a036d660": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"h-f15c2d56b5c": {
+"bang": "斜分"
+},
+"h-f1648ddafc0": {
+"bang": "空气刘海"
+},
+"h-f16e87577ba": {
+"bang": "空气刘海"
+},
+"h-f16f0738092": {
+"bang": "斜分"
+},
+"h-f16f760d705": {
+"bang": "中分"
+},
+"h-f183050c129": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"h-f192f2c75b3": {
+"bang": "空气刘海"
+},
+"h-f192f568573": {
+"bang": "空气刘海"
+},
+"h-f195f7fc8d6": {
+"bang": "中分"
+},
+"h-f1a97fb39fc": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"h-f1aae3c630a": {
+"bang": "中分"
+},
+"h-f1abc7a1ae5": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f1afb861ba3": {
+"bang": "空气刘海"
+},
+"h-f1bcefe667c": {
+"bang": "空气刘海"
+},
+"h-f1c38b95939": {
+"bang": "斜分"
+},
+"h-f1c39289008": {
+"bang": "中分"
+},
+"h-f1cc4f225d2": {
+"bang": "中分"
+},
+"h-f1ccdcb539e": {
+"bang": "中分"
+},
+"h-f1de83b5df8": {
+"bang": "斜分"
+},
+"h-f1e239fc6cc": {
+"bang": "侧分"
+},
+"h-f1e311bcb14": {
+"bang": "空气刘海"
+},
+"h-f1e32d8270a": {
+"bang": "空气刘海"
+},
+"h-f1e4bfbea48": {
+"bang": "中分"
+},
+"h-f1eaf32c090": {
+"bang": "斜分"
+},
+"h-f1ecf4fff7d": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"h-f1eddba38bd": {
+"bang": "斜分"
+},
+"h-f1eecb328bd": {
+"bang": "侧分"
+},
+"h-f1f629b1bc9": {
+"bang": "中分"
+},
+"h-f1f6494f1f7": {
+"bang": "空气刘海"
+},
+"h-f1fc641fb67": {
+"bang": "斜分"
+},
+"h-f203a020b0d": {
+"bang": "空气刘海"
+},
+"h-f20b4f103de": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"h-f20db456b64": {
+"bang": "空气刘海"
+},
+"h-f21367d8306": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f214b89f425": {
+"bang": "斜分"
+},
+"h-f2191f9051b": {
+"bang": "斜分",
+"form": "扎发",
+"form_raw": "盘发",
+"st": "斜分·扎发",
+"up": true
+},
+"h-f2199e525ae": {
+"bang": "斜分"
+},
+"h-f21f2af1a7c": {
+"bang": "空气刘海"
+},
+"h-f222107258e": {
+"bang": "斜分"
+},
+"h-f2317a2b677": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"h-f231fb1e9e0": {
+"bang": "斜分"
+},
+"h-f2393554c88": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f2584d75c0e": {
+"bang": "空气刘海"
+},
+"h-f264ca86165": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"h-f26b0e3f58f": {
+"bang": "空气刘海"
+},
+"h-f26d29d2da6": {
+"bang": "中分"
+},
+"h-f27211b49a2": {
+"bang": "斜分"
+},
+"h-f2807a0411c": {
+"bang": "中分"
+},
+"h-f296c04b65a": {
+"bang": "斜分"
+},
+"h-f2994ee0869": {
+"bang": "空气刘海"
+},
+"h-f29d601d95b": {
+"bang": "碎刘海"
+},
+"h-f2a1e9c5e05": {
+"bang": "齐刘海"
+},
+"h-f2ad7fef354": {
+"bang": "空气刘海"
+},
+"h-f2ae7b5cb88": {
+"bang": "斜分"
+},
+"h-f2b231ba955": {
+"bang": "空气刘海"
+},
+"h-f2b40fe4ec2": {
+"bang": "斜分"
+},
+"h-f2b86990133": {
+"bang": "侧分"
+},
+"h-f2bbecef297": {
+"bang": "中分"
+},
+"h-f2bcf83c430": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f2c168f950c": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f2c5ab5b5ac": {
+"bang": "斜分"
+},
+"h-f2c956d36c0": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f2cb17db9c5": {
+"bang": "空气刘海"
+},
+"h-f2d2fcb6bff": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "侧分·直发",
+"up": false
+},
+"h-f2d39e438e0": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f2da96ffee2": {
+"bang": "空气刘海"
+},
+"h-f2e96e28248": {
+"bang": "空气刘海"
+},
+"h-f2f075fe050": {
+"bang": "斜分"
+},
+"h-f2f38616a83": {
+"bang": "空气刘海"
+},
+"h-f2f3c3c90da": {
+"bang": "空气刘海"
+},
+"h-f2fd36ee755": {
+"bang": "空气刘海"
+},
+"h-f30028855f9": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"h-f304661d542": {
+"bang": "中分"
+},
+"h-f311772f2d7": {
+"bang": "侧分"
+},
+"h-f314c2d885b": {
+"bang": "中分"
+},
+"h-f315ada631c": {
+"bang": "中分"
+},
+"h-f31fd3f3647": {
+"bang": "空气刘海"
+},
+"h-f325330ec04": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "齐刘海·直发",
+"up": false
+},
+"h-f3278a83f53": {
+"bang": "空气刘海"
+},
+"h-f3284f8593e": {
+"bang": "空气刘海"
+},
+"h-f332978fdcf": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f3378c647b3": {
+"bang": "空气刘海"
+},
+"h-f33b6ff4ec4": {
+"bang": "斜分"
+},
+"h-f33f6ba9e0f": {
+"bang": "侧分"
+},
+"h-f341f32a914": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": true
+},
+"h-f344b5b519c": {
+"bang": "中分"
+},
+"h-f35050a06bc": {
+"bang": "斜分"
+},
+"h-f353cc80dd9": {
+"bang": "空气刘海"
+},
+"h-f35f63f601b": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f36462fce84": {
+"bang": "中分"
+},
+"h-f364d683c6a": {
+"bang": "空气刘海"
+},
+"h-f3671d0805a": {
+"bang": "中分"
+},
+"h-f36f4e0e944": {
+"bang": "斜分"
+},
+"h-f37318d4aea": {
+"bang": "中分"
+},
+"h-f3760c03b8a": {
+"bang": "空气刘海"
+},
+"h-f378e0f5540": {
+"bang": "空气刘海"
+},
+"h-f37aab902bc": {
+"bang": "中分"
+},
+"h-f386fb4c9f3": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f38c608c5d5": {
+"bang": "空气刘海"
+},
+"h-f38f39acefd": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"h-f398464078f": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f39eafade6e": {
+"bang": "空气刘海"
+},
+"h-f3b3410d50e": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"h-f3bffd1fec2": {
+"bang": "空气刘海"
+},
+"h-f3c24bd738d": {
+"bang": "中分"
+},
+"h-f3c4ac5de59": {
+"bang": "空气刘海"
+},
+"h-f3c99e0f0a2": {
+"bang": "空气刘海"
+},
+"h-f3cc2a987e0": {
+"bang": "中分"
+},
+"h-f3d9e8b4059": {
+"bang": "空气刘海"
+},
+"h-f3de6cda22d": {
+"bang": "中分"
+},
+"h-f3e47534e2c": {
+"bang": "中分"
+},
+"h-f3e65fcecb7": {
+"bang": "斜分"
+},
+"h-f3f2a97e721": {
+"bang": "空气刘海"
+},
+"h-f3f5975dc6c": {
+"bang": "空气刘海"
+},
+"h-f4067ffa9c2": {
+"bang": "中分"
+},
+"h-f40d023d064": {
+"bang": "中分"
+},
+"h-f40ecbd8770": {
+"bang": "空气刘海"
+},
+"h-f41a30abc1f": {
+"bang": "斜分"
+},
+"h-f41b7e509bf": {
+"bang": "斜分"
+},
+"h-f41c86b875f": {
+"bang": "空气刘海"
+},
+"h-f41cc50c6a3": {
+"bang": "中分"
+},
+"h-f4240e58b3e": {
+"bang": "空气刘海"
+},
+"h-f42ce9a2bc1": {
+"bang": "斜分"
+},
+"h-f43babec661": {
+"bang": "中分"
+},
+"h-f43e641c808": {
+"bang": "空气刘海"
+},
+"h-f440488284d": {
+"bang": "中分"
+},
+"h-f445ecba1ed": {
+"bang": "空气刘海"
+},
+"h-f446163aca9": {
+"bang": "侧分"
+},
+"h-f4471f498fc": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f44aae6b881": {
+"bang": "中分"
+},
+"h-f44deb189fc": {
+"bang": "斜分"
+},
+"h-f44fcc0e8f1": {
+"bang": "空气刘海"
+},
+"h-f4505b2d75d": {
+"bang": "无刘海",
+"form": "扎发",
+"form_raw": "盘发",
+"st": "无刘海·扎发",
+"up": true
+},
+"h-f45331033a1": {
+"bang": "空气刘海"
+},
+"h-f4587be3525": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f45f1e8b9e7": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f4775704dab": {
+"bang": "斜分"
+},
+"h-f47833d458c": {
+"bang": "空气刘海"
+},
+"h-f483bc746c1": {
+"bang": "空气刘海"
+},
+"h-f48b3263e57": {
+"bang": "斜分"
+},
+"h-f493497a601": {
+"bang": "空气刘海"
+},
+"h-f493fb4a45f": {
+"bang": "斜分"
+},
+"h-f49585d101d": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"h-f49603e2bad": {
+"bang": "中分"
+},
+"h-f49716fde1a": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f499417bdbe": {
+"bang": "中分"
+},
+"h-f4a30e35721": {
+"bang": "斜分"
+},
+"h-f4a8de12cf4": {
+"bang": "斜分"
+},
+"h-f4b555898f6": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"h-f4b67e18748": {
+"bang": "斜分"
+},
+"h-f4b7083011e": {
+"bang": "斜分"
+},
+"h-f4bac4de8bd": {
+"bang": "中分"
+},
+"h-f4bebb6c7ac": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"h-f4c7fe54721": {
+"bang": "空气刘海"
+},
+"h-f4cd11ab0d3": {
+"bang": "空气刘海"
+},
+"h-f4cfba2eedb": {
+"bang": "空气刘海"
+},
+"h-f4d008ca477": {
+"bang": "中分"
+},
+"h-f4ddede2826": {
+"bang": "空气刘海"
+},
+"h-f4e3570fd63": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"h-f4eb1a912c8": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-f4ec91c65df": {
+"bang": "斜分"
+},
+"h-f4f4a6dd0b2": {
+"bang": "空气刘海"
+},
+"h-f4f638cb4fa": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f5008f2645b": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f503210bc15": {
+"bang": "中分"
+},
+"h-f50592ba25c": {
+"bang": "中分"
+},
+"h-f505b75519d": {
+"bang": "空气刘海"
+},
+"h-f5078a468a6": {
+"bang": "斜分"
+},
+"h-f509551f705": {
+"bang": "中分"
+},
+"h-f50e77177ad": {
+"bang": "中分"
+},
+"h-f5151b66914": {
+"bang": "空气刘海"
+},
+"h-f51a9fecdfb": {
+"bang": "空气刘海"
+},
+"h-f5209faec95": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f5283a019d1": {
+"bang": "中分"
+},
+"h-f528bf98c0f": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f52994452e8": {
+"bang": "空气刘海"
+},
+"h-f529a577a10": {
+"bang": "斜分"
+},
+"h-f53495df130": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"h-f539f0b7a85": {
+"bang": "空气刘海"
+},
+"h-f53a6ebba11": {
+"bang": "中分"
+},
+"h-f53fab5a5c5": {
+"bang": "空气刘海"
+},
+"h-f5435e8dac8": {
+"bang": "空气刘海"
+},
+"h-f54e2d59188": {
+"bang": "斜分"
+},
+"h-f54f3483e87": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f55a616c292": {
+"bang": "空气刘海"
+},
+"h-f55ca2dd4b1": {
+"bang": "空气刘海"
+},
+"h-f56026dc91d": {
+"bang": "空气刘海"
+},
+"h-f566878981d": {
+"bang": "齐刘海"
+},
+"h-f5697797e8b": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"h-f56c82162c2": {
+"bang": "空气刘海"
+},
+"h-f579bd67608": {
+"bang": "空气刘海"
+},
+"h-f57c322665e": {
+"bang": "空气刘海"
+},
+"h-f57ce4da919": {
+"bang": "空气刘海"
+},
+"h-f58315139b3": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": true
+},
+"h-f588eb9fc7e": {
+"bang": "空气刘海"
+},
+"h-f58a482c946": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f59427e71e8": {
+"bang": "斜分"
+},
+"h-f595f590337": {
+"bang": "空气刘海"
+},
+"h-f59ef7a8d20": {
+"bang": "空气刘海"
+},
+"h-f5a000c18de": {
+"bang": "空气刘海"
+},
+"h-f5b0ab81d82": {
+"bang": "空气刘海"
+},
+"h-f5b1701b046": {
+"bang": "中分"
+},
+"h-f5b498d5b8d": {
+"bang": "中分"
+},
+"h-f5b75c58c3e": {
+"bang": "斜分"
+},
+"h-f5ba92049d6": {
+"bang": "空气刘海"
+},
+"h-f5c7fe857fb": {
+"bang": "空气刘海"
+},
+"h-f5d332e58a1": {
+"bang": "空气刘海"
+},
+"h-f5d6915f5db": {
+"bang": "侧分"
+},
+"h-f5d6f53e780": {
+"bang": "空气刘海"
+},
+"h-f5e7ed01055": {
+"bang": "碎刘海",
+"form": "狼尾",
+"form_raw": "狼尾",
+"st": "碎刘海·狼尾",
+"up": false
+},
+"h-f5eb9be0868": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f5f26c4b5dd": {
+"bang": "中分"
+},
+"h-f5f851cf37b": {
+"bang": "空气刘海"
+},
+"h-f6057b529c2": {
+"bang": "空气刘海"
+},
+"h-f6091f2e807": {
+"bang": "空气刘海"
+},
+"h-f612b60100e": {
+"bang": "中分"
+},
+"h-f613c12d08d": {
+"bang": "中分"
+},
+"h-f615d6ed8d2": {
+"bang": "斜分"
+},
+"h-f6271a84f74": {
+"bang": "空气刘海"
+},
+"h-f640092bf21": {
+"bang": "中分"
+},
+"h-f6459568917": {
+"bang": "斜分"
+},
+"h-f655f760e43": {
+"bang": "空气刘海"
+},
+"h-f6579990404": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "中分·直发",
+"up": false
+},
+"h-f65d502ff02": {
+"bang": "斜分"
+},
+"h-f66537dd108": {
+"bang": "空气刘海"
+},
+"h-f67a230e50d": {
+"bang": "空气刘海"
+},
+"h-f67b971b5fd": {
+"bang": "空气刘海"
+},
+"h-f67bfd88229": {
+"bang": "空气刘海"
+},
+"h-f68024374b0": {
+"bang": "碎刘海"
+},
+"h-f68249ce3e4": {
+"bang": "斜分"
+},
+"h-f682c3547d9": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f68a85506cc": {
+"bang": "空气刘海"
+},
+"h-f68d682d3d9": {
+"bang": "中分"
+},
+"h-f6940d7b2ee": {
+"bang": "空气刘海"
+},
+"h-f6ab53fc310": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"h-f6b369b80da": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"h-f6be467f189": {
+"bang": "斜分"
+},
+"h-f6bea195134": {
+"bang": "空气刘海"
+},
+"h-f6bf5d980b8": {
+"bang": "斜分",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "斜分·扎发",
+"up": true
+},
+"h-f6c28357138": {
+"bang": "斜分"
+},
+"h-f6c7c353747": {
+"bang": "斜分"
+},
+"h-f6f0f386607": {
+"bang": "斜分"
+},
+"h-f703d4eab7f": {
+"bang": "中分"
+},
+"h-f7045a08216": {
+"bang": "空气刘海"
+},
+"h-f70c60387b3": {
+"bang": "中分"
+},
+"h-f711376bc22": {
+"bang": "空气刘海"
+},
+"h-f71af5f1655": {
+"bang": "中分"
+},
+"h-f71cf6eb4f4": {
+"bang": "齐刘海"
+},
+"h-f71f04248bc": {
+"bang": "中分"
+},
+"h-f71f980dde3": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "中分·直发",
+"up": false
+},
+"h-f72c17a77f6": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-f72de074a7e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f74a3ec8211": {
+"bang": "中分"
+},
+"h-f751f57cc4a": {
+"bang": "空气刘海"
+},
+"h-f759e44089d": {
+"bang": "空气刘海"
+},
+"h-f766c8ce0fe": {
+"bang": "侧分"
+},
+"h-f77b96496ee": {
+"bang": "中分"
+},
+"h-f77f5471ec2": {
+"bang": "空气刘海"
+},
+"h-f77f7cdfc0d": {
+"bang": "齐刘海"
+},
+"h-f7834ab30e1": {
+"bang": "空气刘海"
+},
+"h-f78726fd7f3": {
+"bang": "斜分"
+},
+"h-f78ea3d30e8": {
+"bang": "空气刘海"
+},
+"h-f7915deffc1": {
+"bang": "斜分"
+},
+"h-f795a74f2f1": {
+"bang": "空气刘海"
+},
+"h-f797062ee95": {
+"bang": "空气刘海"
+},
+"h-f7a1f3d3fc0": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"h-f7b6b7540cd": {
+"bang": "中分"
+},
+"h-f7c79a59c44": {
+"bang": "斜分"
+},
+"h-f7c9e4db917": {
+"bang": "空气刘海"
+},
+"h-f7cd36608c1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f7d025367cf": {
+"bang": "空气刘海"
+},
+"h-f7d1449efae": {
+"bang": "中分"
+},
+"h-f7d5c2b329d": {
+"bang": "空气刘海"
+},
+"h-f7dd71e6af7": {
+"bang": "斜分"
+},
+"h-f7ddede1c3d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f7e67f9d223": {
+"bang": "空气刘海"
+},
+"h-f7e87b97497": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f7ec075fa58": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": true
+},
+"h-f7f4be0fd8b": {
+"bang": "空气刘海"
+},
+"h-f7fd1b732e2": {
+"bang": "空气刘海"
+},
+"h-f8001953458": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f80070d5235": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f804db419c7": {
+"bang": "无刘海",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "无刘海·扎发",
+"up": true
+},
+"h-f80cec0fda6": {
+"bang": "空气刘海"
+},
+"h-f81a20b9efa": {
+"bang": "斜分"
+},
+"h-f81cedf1a07": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"h-f81ef92a5e3": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f82336b7e54": {
+"bang": "中分"
+},
+"h-f825b9f7f6a": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"h-f827c0bbf71": {
+"bang": "空气刘海"
+},
+"h-f82f724f5dc": {
+"bang": "空气刘海"
+},
+"h-f8340c7d261": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f8364b69040": {
+"bang": "斜分"
+},
+"h-f836d66b1f4": {
+"bang": "侧分"
+},
+"h-f83bf554a08": {
+"bang": "斜分"
+},
+"h-f8410316209": {
+"bang": "斜分"
+},
+"h-f84730cfbd0": {
+"bang": "斜分"
+},
+"h-f850519d0fd": {
+"bang": "空气刘海"
+},
+"h-f855dba3b6c": {
+"bang": "无刘海",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "无刘海·扎发",
+"up": true
+},
+"h-f85d730bce2": {
+"bang": "齐刘海"
+},
+"h-f867f0e69bc": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "斜分·直发",
+"up": false
+},
+"h-f86cb5e3fe0": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"h-f86edd8c1bb": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f87b6f88b79": {
+"bang": "斜分"
+},
+"h-f87e08d93cb": {
+"bang": "斜分"
+},
+"h-f87f2b99ddb": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-f87f3ec61f9": {
+"bang": "斜分"
+},
+"h-f87f98627f9": {
+"bang": "空气刘海"
+},
+"h-f8804eebe44": {
+"bang": "中分"
+},
+"h-f8852799dcb": {
+"bang": "中分"
+},
+"h-f88aab03eb4": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"h-f88c0a59d65": {
+"bang": "空气刘海"
+},
+"h-f88e460d046": {
+"bang": "斜分"
+},
+"h-f8a2140ddf0": {
+"bang": "中分"
+},
+"h-f8a214669b3": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"h-f8a43da00e6": {
+"bang": "空气刘海"
+},
+"h-f8a690ad95d": {
+"bang": "斜分"
+},
+"h-f8ac622520d": {
+"bang": "中分"
+},
+"h-f8b609a5d79": {
+"bang": "中分"
+},
+"h-f8bb3566ef2": {
+"bang": "空气刘海"
+},
+"h-f8bcb4bf995": {
+"bang": "空气刘海"
+},
+"h-f8d90709326": {
+"bang": "空气刘海"
+},
+"h-f8dce8b3172": {
+"bang": "空气刘海"
+},
+"h-f8dd3e0ddf0": {
+"bang": "空气刘海"
+},
+"h-f8e5a155187": {
+"bang": "空气刘海"
+},
+"h-f8ebdbeb6b7": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "直发",
+"st": "中分·直发",
+"up": false
+},
+"h-f8edb48c714": {
+"bang": "空气刘海"
+},
+"h-f8ef1f742be": {
+"bang": "空气刘海"
+},
+"h-f8f80925722": {
+"bang": "斜分"
+},
+"h-f90052d28c8": {
+"bang": "斜分"
+},
+"h-f91ce671038": {
+"bang": "斜分"
+},
+"h-f91fa7963d3": {
+"bang": "空气刘海"
+},
+"h-f9231eb0370": {
+"bang": "中分"
+},
+"h-f924e25c00a": {
+"bang": "空气刘海"
+},
+"h-f92a97560b2": {
+"bang": "空气刘海"
+},
+"h-f93399479c6": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"h-f9403d4a104": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f9414b7b213": {
+"bang": "空气刘海"
+},
+"h-f94caeecc07": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-f9547d03d2a": {
+"bang": "齐刘海"
+},
+"h-f95683cdcf1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f95a254ad0e": {
+"bang": "空气刘海"
+},
+"h-f9686b04473": {
+"bang": "斜分"
+},
+"h-f970a800f96": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-f9787eb136b": {
+"bang": "侧分"
+},
+"h-f97be8b4d0a": {
+"bang": "空气刘海"
+},
+"h-f97f327c362": {
+"bang": "空气刘海"
+},
+"h-f9be9b84367": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-f9bec34e254": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "齐刘海·直发",
+"up": false
+},
+"h-f9c4277fe1f": {
+"bang": "斜分"
+},
+"h-f9c9e5367bf": {
+"bang": "斜分"
+},
+"h-f9d72de9d3f": {
+"bang": "空气刘海"
+},
+"h-f9db0bfee33": {
+"bang": "斜分"
+},
+"h-f9dc6a7b077": {
+"bang": "碎刘海"
+},
+"h-f9e17f0a804": {
+"bang": "斜分"
+},
+"h-f9e237c8f5e": {
+"bang": "空气刘海"
+},
+"h-f9f5c9d08c3": {
+"bang": "碎刘海",
+"form": "扎发",
+"form_raw": "盘发",
+"st": "碎刘海·扎发",
+"up": true
+},
+"h-f9f5edaa918": {
+"bang": "空气刘海"
+},
+"h-f9fc946d3b6": {
+"bang": "斜分"
+},
+"h-fa01e8848d3": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fa05bf5387c": {
+"bang": "斜分"
+},
+"h-fa114fe2b17": {
+"bang": "斜分"
+},
+"h-fa14285f0b4": {
+"bang": "空气刘海"
+},
+"h-fa1b4c28531": {
+"bang": "斜分"
+},
+"h-fa1bc4e02c5": {
+"bang": "中分"
+},
+"h-fa2a9730ad1": {
+"bang": "斜分"
+},
+"h-fa2ab2f7303": {
+"bang": "侧分"
+},
+"h-fa385d231b0": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fa3f83c15f1": {
+"bang": "空气刘海"
+},
+"h-fa439809660": {
+"bang": "无刘海",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "无刘海·扎发",
+"up": true
+},
+"h-fa4b3556310": {
+"bang": "空气刘海"
+},
+"h-fa4dc7dba16": {
+"bang": "齐刘海"
+},
+"h-fa51362c487": {
+"bang": "空气刘海"
+},
+"h-fa566077a04": {
+"bang": "中分"
+},
+"h-fa61af1b807": {
+"bang": "空气刘海"
+},
+"h-fa65ce2bea2": {
+"bang": "空气刘海"
+},
+"h-fa6cdde29e0": {
+"bang": "中分"
+},
+"h-fa71b8e5982": {
+"bang": "空气刘海"
+},
+"h-fa7262f412a": {
+"bang": "斜分"
+},
+"h-fa795c44fd3": {
+"bang": "空气刘海",
+"form": "扎发",
+"form_raw": "丸子头",
+"st": "空气刘海·扎发",
+"up": true
+},
+"h-fa798888771": {
+"bang": "空气刘海"
+},
+"h-fa7afc61d10": {
+"bang": "空气刘海"
+},
+"h-fa7bad2a401": {
+"bang": "侧分"
+},
+"h-fa837d6aa8e": {
+"bang": "侧分"
+},
+"h-fa89e192ef7": {
+"bang": "空气刘海"
+},
+"h-fa9a1e3b556": {
+"bang": "中分"
+},
+"h-faa2ac58cb3": {
+"bang": "中分"
+},
+"h-faaef64f5bc": {
+"bang": "斜分"
+},
+"h-fab36beac51": {
+"bang": "斜分"
+},
+"h-fab4fa56476": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fabfd7db09a": {
+"bang": "斜分"
+},
+"h-fac96077717": {
+"bang": "斜分"
+},
+"h-facc2ec1026": {
+"bang": "空气刘海"
+},
+"h-fadaf000d69": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fadbce038c1": {
+"bang": "中分"
+},
+"h-fade63e42ca": {
+"bang": "中分"
+},
+"h-fadf0621d5c": {
+"bang": "空气刘海"
+},
+"h-fae03d96d95": {
+"bang": "斜分"
+},
+"h-faea1e5d287": {
+"bang": "斜分"
+},
+"h-faec0c6310e": {
+"bang": "中分"
+},
+"h-fafa37b773f": {
+"bang": "中分"
+},
+"h-fafbb3b76ab": {
+"bang": "斜分"
+},
+"h-fafd457d4fd": {
+"bang": "斜分"
+},
+"h-fb028dc000b": {
+"bang": "空气刘海"
+},
+"h-fb18208d42e": {
+"bang": "空气刘海"
+},
+"h-fb1b1228444": {
+"bang": "斜分"
+},
+"h-fb1c16b91ec": {
+"bang": "中分"
+},
+"h-fb2571af3d1": {
+"bang": "斜分"
+},
+"h-fb257d9279b": {
+"bang": "中分"
+},
+"h-fb40d73900f": {
+"bang": "空气刘海"
+},
+"h-fb41e2f5ca4": {
+"bang": "空气刘海"
+},
+"h-fb4f38de4d4": {
+"bang": "空气刘海"
+},
+"h-fb526ab6573": {
+"bang": "空气刘海"
+},
+"h-fb611c85402": {
+"bang": "中分"
+},
+"h-fb764a935d3": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fb79d405a51": {
+"bang": "空气刘海"
+},
+"h-fb7ff1a4eab": {
+"bang": "中分"
+},
+"h-fb91e715311": {
+"bang": "碎刘海"
+},
+"h-fb946daf3f4": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fb96019ce0c": {
+"bang": "斜分"
+},
+"h-fb9e5e8d08d": {
+"bang": "空气刘海"
+},
+"h-fba19a95797": {
+"bang": "中分"
+},
+"h-fbb27eb8000": {
+"bang": "中分"
+},
+"h-fbb3f167ec2": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fbb77c50896": {
+"bang": "斜分"
+},
+"h-fbbabdf581f": {
+"bang": "空气刘海"
+},
+"h-fbbc1ce35fc": {
+"bang": "中分"
+},
+"h-fbc709c8f23": {
+"bang": "空气刘海"
+},
+"h-fbd33a87ecd": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "齐刘海·直发",
+"up": false
+},
+"h-fbe68e9d974": {
+"bang": "齐刘海",
+"form": "扎发",
+"form_raw": "盘发",
+"st": "齐刘海·扎发",
+"up": true
+},
+"h-fbe737c1d29": {
+"bang": "空气刘海"
+},
+"h-fbe8fbda15a": {
+"bang": "斜分"
+},
+"h-fbee3d4db27": {
+"bang": "空气刘海"
+},
+"h-fbeeca14012": {
+"bang": "中分"
+},
+"h-fbf358e9978": {
+"bang": "中分"
+},
+"h-fc0bb7f6f1b": {
+"bang": "空气刘海"
+},
+"h-fc144bd651c": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"h-fc152f72c07": {
+"bang": "空气刘海"
+},
+"h-fc1734323fd": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-fc19ed0a366": {
+"bang": "空气刘海"
+},
+"h-fc20b91b0f5": {
+"bang": "中分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "中分·直发",
+"up": false
+},
+"h-fc22b375893": {
+"bang": "中分"
+},
+"h-fc2377f9ede": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"h-fc257a13f66": {
+"bang": "空气刘海"
+},
+"h-fc2b19947ec": {
+"bang": "空气刘海"
+},
+"h-fc3ffd2fed9": {
+"bang": "斜分"
+},
+"h-fc4548540b1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fc46ff97018": {
+"bang": "空气刘海"
+},
+"h-fc61e793a16": {
+"bang": "空气刘海"
+},
+"h-fc7052bda70": {
+"bang": "侧分"
+},
+"h-fc792ceed89": {
+"bang": "斜分"
+},
+"h-fc798a30f39": {
+"bang": "空气刘海"
+},
+"h-fc7bd65b7ed": {
+"bang": "侧分"
+},
+"h-fc80d892f38": {
+"bang": "中分"
+},
+"h-fc82fcbeb33": {
+"bang": "侧分"
+},
+"h-fc842dc0aaa": {
+"bang": "空气刘海"
+},
+"h-fc871148e8e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fc943690f2e": {
+"bang": "斜分"
+},
+"h-fc967c569fc": {
+"bang": "空气刘海"
+},
+"h-fc9732efdfb": {
+"bang": "碎刘海"
+},
+"h-fca33f6e538": {
+"bang": "斜分"
+},
+"h-fca60c2e02f": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"h-fca6d906a22": {
+"bang": "斜分"
+},
+"h-fcac0bab2dd": {
+"bang": "空气刘海"
+},
+"h-fcb2293f145": {
+"bang": "空气刘海"
+},
+"h-fcb592f84b5": {
+"bang": "中分"
+},
+"h-fcce3fd3186": {
+"bang": "空气刘海"
+},
+"h-fcce7c003e7": {
+"bang": "空气刘海"
+},
+"h-fcd20497037": {
+"bang": "空气刘海"
+},
+"h-fce63832579": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-fcee41f3031": {
+"bang": "中分"
+},
+"h-fcfe47092e7": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fd02c2f2cf2": {
+"bang": "空气刘海"
+},
+"h-fd03a4b50e9": {
+"bang": "侧分",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "侧分·直发",
+"up": false
+},
+"h-fd072cc29cc": {
+"bang": "斜分"
+},
+"h-fd0c80f2ce1": {
+"bang": "空气刘海"
+},
+"h-fd18170c3a9": {
+"bang": "空气刘海"
+},
+"h-fd1cd9d541e": {
+"bang": "空气刘海"
+},
+"h-fd2238cae24": {
+"bang": "空气刘海"
+},
+"h-fd27018a131": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fd2777813cd": {
+"bang": "空气刘海"
+},
+"h-fd2788c9697": {
+"bang": "空气刘海"
+},
+"h-fd2f4dc0b94": {
+"bang": "中分"
+},
+"h-fd3f3ec700e": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fd544daec6f": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fd5cfb81b54": {
+"bang": "空气刘海"
+},
+"h-fd5f7ce0449": {
+"bang": "斜分"
+},
+"h-fd666d5271b": {
+"bang": "空气刘海"
+},
+"h-fd6ee46195d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fd7860983a3": {
+"bang": "空气刘海"
+},
+"h-fd7e5707891": {
+"bang": "空气刘海"
+},
+"h-fd7ef8a491f": {
+"bang": "斜分"
+},
+"h-fd86609ce0a": {
+"bang": "斜分"
+},
+"h-fd9ad522d16": {
+"bang": "侧分"
+},
+"h-fd9c4e4d743": {
+"bang": "空气刘海"
+},
+"h-fda149c8c21": {
+"bang": "空气刘海"
+},
+"h-fda5d4ba9cb": {
+"bang": "空气刘海"
+},
+"h-fdaabf3878e": {
+"bang": "空气刘海"
+},
+"h-fdb65769e10": {
+"bang": "齐刘海",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "齐刘海·扎发",
+"up": true
+},
+"h-fdba95c5604": {
+"bang": "斜分"
+},
+"h-fdbb1440454": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-fdbcd004ebc": {
+"bang": "中分"
+},
+"h-fdbf46986b9": {
+"bang": "斜分",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "斜分·扎发",
+"up": true
+},
+"h-fdd1db4b715": {
+"bang": "空气刘海"
+},
+"h-fdd23f4e52c": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"h-fdd6144f725": {
+"bang": "空气刘海"
+},
+"h-fddadb7ea33": {
+"bang": "空气刘海"
+},
+"h-fde00cc728a": {
+"bang": "中分"
+},
+"h-fde86c84b86": {
+"bang": "斜分"
+},
+"h-fde99093332": {
+"bang": "空气刘海"
+},
+"h-fdf4191bffc": {
+"bang": "空气刘海"
+},
+"h-fdfd6575c8d": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fdfe475f0b4": {
+"bang": "空气刘海"
+},
+"h-fe04d692187": {
+"bang": "空气刘海"
+},
+"h-fe0c5f18f06": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "直发",
+"st": "斜分·直发",
+"up": false
+},
+"h-fe0dc8fc40c": {
+"bang": "斜分"
+},
+"h-fe0ed6ce7d8": {
+"bang": "碎刘海"
+},
+"h-fe16a7cbd42": {
+"bang": "空气刘海"
+},
+"h-fe1b0b63a01": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"h-fe1ec85ce40": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-fe1f76d2a54": {
+"bang": "中分"
+},
+"h-fe2490affba": {
+"bang": "无刘海",
+"form": "扎发",
+"form_raw": "盘发",
+"st": "无刘海·扎发",
+"up": true
+},
+"h-fe25edbae95": {
+"bang": "齐刘海"
+},
+"h-fe2f1934a9c": {
+"bang": "斜分"
+},
+"h-fe301557cbc": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fe3436efaa9": {
+"bang": "中分"
+},
+"h-fe395dfeed7": {
+"bang": "斜分"
+},
+"h-fe396558c35": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fe3af7b3247": {
+"bang": "中分"
+},
+"h-fe482fe6229": {
+"bang": "斜分"
+},
+"h-fe49ec20571": {
+"bang": "空气刘海"
+},
+"h-fe54d32f191": {
+"bang": "斜分"
+},
+"h-fe56ca57813": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fe5d9cb6052": {
+"bang": "中分"
+},
+"h-fe62f703595": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "内扣",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fe632ad5ca4": {
+"bang": "斜分"
+},
+"h-fe68b0259da": {
+"bang": "斜分"
+},
+"h-fe719f38872": {
+"bang": "中分"
+},
+"h-fe71cbbadf0": {
+"bang": "空气刘海"
+},
+"h-fe7a9bf4057": {
+"bang": "中分"
+},
+"h-fe828031873": {
+"bang": "无刘海",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "无刘海·扎发",
+"up": true
+},
+"h-fe840f29a5b": {
+"bang": "空气刘海"
+},
+"h-fe950e617ad": {
+"bang": "空气刘海"
+},
+"h-fe9b64bd26a": {
+"bang": "中分"
+},
+"h-feabf5f8e25": {
+"bang": "斜分"
+},
+"h-feacd72662f": {
+"bang": "空气刘海"
+},
+"h-feb6c66e825": {
+"bang": "空气刘海"
+},
+"h-febf9674ac4": {
+"bang": "空气刘海"
+},
+"h-fec2e268625": {
+"bang": "空气刘海"
+},
+"h-fec53662d01": {
+"bang": "中分"
+},
+"h-fecbb82610c": {
+"bang": "斜分"
+},
+"h-fed20d658f4": {
+"bang": "空气刘海"
+},
+"h-fed345cd9bd": {
+"bang": "空气刘海"
+},
+"h-fed8bb18cc9": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"h-fed933ecf8a": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "内扣",
+"st": "斜分·直发",
+"up": false
+},
+"h-fedfa9f7735": {
+"bang": "中分"
+},
+"h-fef9a9ca82f": {
+"bang": "空气刘海"
+},
+"h-fefca621497": {
+"bang": "中分"
+},
+"h-ff012a3b8d3": {
+"bang": "中分"
+},
+"h-ff065c5be6b": {
+"bang": "无刘海",
+"form": "扎发",
+"form_raw": "马尾",
+"st": "无刘海·扎发",
+"up": true
+},
+"h-ff0bd91a441": {
+"bang": "中分"
+},
+"h-ff0caca49ae": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "外翘",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-ff112c03a21": {
+"bang": "斜分"
+},
+"h-ff1fe1b3928": {
+"bang": "中分"
+},
+"h-ff297594750": {
+"bang": "中分"
+},
+"h-ff35ac041f1": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-ff39b03654b": {
+"bang": "斜分"
+},
+"h-ff3e2435d66": {
+"bang": "空气刘海"
+},
+"h-ff47e9094a3": {
+"bang": "中分"
+},
+"h-ff4c248b811": {
+"bang": "斜分",
+"form": "直发",
+"form_raw": "外翘",
+"st": "斜分·直发",
+"up": false
+},
+"h-ff5fadcca9f": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-ff65c682b3f": {
+"bang": "中分"
+},
+"h-ff681e06f28": {
+"bang": "斜分"
+},
+"h-ff6865a4194": {
+"bang": "空气刘海"
+},
+"h-ff750342a10": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-ff7be119814": {
+"bang": "中分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "中分·卷发",
+"up": false
+},
+"h-ff8d546961f": {
+"bang": "空气刘海"
+},
+"h-ff99e2b582d": {
+"bang": "空气刘海"
+},
+"h-ffa07416073": {
+"bang": "空气刘海"
+},
+"h-ffa826a30d1": {
+"bang": "空气刘海",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "空气刘海·卷发",
+"up": false
+},
+"h-ffaba8521b2": {
+"bang": "中分"
+},
+"h-ffadc16064c": {
+"bang": "侧分"
+},
+"h-ffb0a9cec14": {
+"bang": "斜分",
+"form": "卷发",
+"form_raw": "大波浪",
+"st": "斜分·卷发",
+"up": false
+},
+"h-ffb0cfad082": {
+"bang": "侧分"
+},
+"h-ffb69f357ef": {
+"bang": "空气刘海"
+},
+"h-ffc01c32c22": {
+"bang": "斜分"
+},
+"h-ffc2179c3cb": {
+"bang": "斜分"
+},
+"h-ffca9333176": {
+"bang": "空气刘海"
+},
+"h-ffd5e1be7f6": {
+"bang": "齐刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "齐刘海·直发",
+"up": false
+},
+"h-ffd9adb168d": {
+"bang": "斜分"
+},
+"h-ffde08c58a0": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-ffe8b0807b0": {
+"bang": "空气刘海"
+},
+"h-fff94623ab5": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "层次剪",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-fffdef5e043": {
+"bang": "空气刘海",
+"form": "直发",
+"form_raw": "直发",
+"st": "空气刘海·直发",
+"up": false
+},
+"h-ffff16f4e35": {
+"bang": "空气刘海"
+}
+}

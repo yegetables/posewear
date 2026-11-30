@@ -1,0 +1,13 @@
+.git
+.github
+node_modules
+dist
+dist-assets
+assets-raw
+raw
+tests/screenshots
+*.log
+*.zip
+.DS_Store
+.env
+test/.env.production
