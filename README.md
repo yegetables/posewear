@@ -8,15 +8,15 @@
 
 **给绘画、摄影与 AI 生图准备的视觉参考库与浏览器创作台**
 
-12 个精选图库 · 5,700+ 条参考素材 · 中英双语提示词 · 打开即用，零账号、零订阅。
+14 个图库 · 6,100+ 条参考素材 · 中英双语提示词 · 打开即用，零账号、零订阅。
 
 [![在线体验](https://img.shields.io/badge/demo-posewear.pages.dev-ff2442?style=flat)](https://posewear.pages.dev/)
-[![12 个素材库](https://img.shields.io/badge/libraries-12%20%C2%B7%205%2C700%2B-111111?style=flat)](#12-个素材库一览)
+[![14 个素材库](https://img.shields.io/badge/libraries-14%20%C2%B7%206%2C100%2B-111111?style=flat)](#14-个素材库一览)
 [![GitHub release](https://img.shields.io/github/v/release/atuizz/posewear?style=flat&color=111111)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-111111?style=flat)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/atuizz/posewear?style=flat&color=111111)](https://github.com/atuizz/posewear/stargazers)
 
-**[在线体验](https://posewear.pages.dev/)** · [核心亮点](#核心亮点) · [素材库一览](#12-个素材库一览) · [生图方式](#三种生图方式) · [本地运行](#本地运行) · [English](README.en.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [更新日志](CHANGELOG.md)
+**[在线体验](https://posewear.pages.dev/)** · [核心亮点](#核心亮点) · [素材库一览](#14-个素材库一览) · [生图方式](#三种生图方式) · [本地运行](#本地运行) · [English](README.en.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [更新日志](CHANGELOG.md)
 
 <br>
 
@@ -42,7 +42,7 @@
 | **可插拔素材源** | `POSEWEAR_LAN_BASE` + `POSEWEAR_LAN_COLLECTIONS` 指定哪些库从 AList/OpenList 读；未启用的库继续走官方公开目录与 CDN。公开部署把 `POSEWEAR_LAN_COLLECTIONS` 留空即为原版行为。 |
 | **两个新增库** | `摄影与运镜`（110 条：取景/机位/焦距/光圈/布光/调色/纹理/风格/艺术家）与 `原创服装集`（39 套 / 126 张：设计板 + 试穿图 + 分栏提示词，按作者与风格分类）。 |
 | **字段与筛选增强** | 人像/发型库增加 刘海、外形、束发、发色；场景库增加场景线，光影库增加光线类型，历代服饰增加性别；服装库从分类名回填颜色。补标结果单独存在 `data/style-overrides.json`，**只填上游留空的字段**（上游有值一律以它为准），删掉即回滚。 |
-| **工作台按职能分组** | 左侧按「人物 / 服装 / 姿势」三步挂载对应素材库入口；选择器内提供与首页一致的全量筛选（不再只有首页能筛）。 |
+| **选择器内全量筛选** | 工作台每一步的「从库中选」弹窗里都有和首页一致的筛选（人像的类型/发长/刘海/外形/束发/发色，服装的分类/颜色/单品……），并带分页与「还有 N 项」。上游 1.5.2 的独立发型/场景步骤照常保留，不额外叠加重复入口。 |
 | **ComfyUI 地址可配置** | 设置里可直接填任意可达的 ComfyUI 地址（`http(s)://host:port`），不再限制本机回环，配合 `POSEWEAR_DEFAULT_ENGINE` 给默认值。 |
 | **数据源面板** | 右上角「数据源」列出每个库的来源站点、来源项目、作者/版权、条目数、本地快照时间，可展开查看详情；并提供「检测更新」对比上游仓库最新提交。 |
 | **MCP 服务** | 部署后站点自带 `POST /mcp`（Streamable HTTP MCP），任何 agent 都能把它当工具用：列库、搜索、取详情、拼参考简报。 |
@@ -58,6 +58,14 @@ cp .env.public .env            # 全在线模式；要接自己的 AList 则改�
 docker compose --env-file .env up -d --build
 # 打开 http://<你的局域网 IP>:8787/
 ```
+
+端口冲突时用 `POSEWEAR_PORT` 换映射（容器内部始终是 8787）：
+
+```bash
+POSEWEAR_PORT=8790 POSEWEAR_SUBNET=172.31.0.0/24 docker compose up -d
+```
+
+两个 env 示例的定位：`test/.env.public` 可提交、可分享，等于原版行为；`test/.env.production` 是本机私有配置（含内网地址与 AList），已被 `.gitignore` 排除，别拿去公开部署。
 
 **Docker**
 
@@ -137,6 +145,17 @@ curl -s http://<host>:8787/mcp -H 'content-type: application/json' -d '{
 ```
 
 18+ 条目与界面一致，默认从 API 结果里过滤。若站点在反向代理后面，设置 `POSEWEAR_PUBLIC_URL`（例如 `https://pose.example.com`），返回的图片地址会用它做前缀。
+
+### 与上游同步
+
+本分支以 rebase 方式跟随上游：`origin` 指向上游 `atuizz/posewear`（只 fetch），`mine` 指向本 fork（只 push），本地改动压成少量提交，重放时只解 3 个文件的冲突（`src/index.html` 的步骤结构、`src/studio.js` 的槽位过滤、`src/sw.js` 的预缓存清单）。
+
+```bash
+git fetch origin && git rebase origin/main
+git push mine HEAD:main
+```
+
+版本标签用 `v<上游版本>-fork`（如 `v1.2.0-fork`），避免和上游的 `v1.0.0` 撞号。
 
 ### 素材来源与致谢
 
@@ -226,7 +245,7 @@ curl -s http://<host>:8787/mcp -H 'content-type: application/json' -d '{
   <tr>
     <td width="50%" valign="top">
       <b>全局命令面板（⌘K）× 快捷选择器</b><br>
-      任意页面按 <code>⌘K</code> / <code>Ctrl+K</code> 模糊检索并直达 12 个图库、无限画布工具、造型方案、同屏对比、速写计时器与外观/语言切换；选择器支持分类快筛、「仅看收藏」与拖拽上传。
+      任意页面按 <code>⌘K</code> / <code>Ctrl+K</code> 模糊检索并直达全部图库、无限画布工具、造型方案、同屏对比、速写计时器与外观/语言切换；选择器支持分类快筛、「仅看收藏」与拖拽上传。
     </td>
     <td width="50%" valign="top">
       <b>五语界面 × 零账号纯本地</b><br>
@@ -237,14 +256,18 @@ curl -s http://<host>:8787/mcp -H 'content-type: application/json' -d '{
 
 ---
 
-## 12 个素材库一览
+## 14 个素材库一览
 
 | 分组 | 素材库 | 规模 | 特点 |
 | :--- | :--- | :---: | :--- |
 | **姿态** | 姿势 · 深度姿势 | `288` × 2 | 同动作同机位成对联动，多拍摄角度，支持卡片原地翻面、同屏对比与卷帘叠加 |
-| **人物造型** | 人像 · 表情 · 发型 | `1,499` / `95` / `122` | CC0 虚构人像脸模、ICT-FaceKit 情绪强度分级、多发色变体热链参考 |
+| **人物造型** | 人像 · 表情 · 发型 | `1,499` / `95` / `893` | 虚构人像脸模、情绪强度分级、假人头发型参考（刘海/外形/束发/发色可筛） |
 | **服饰** | 服装 · 动画服装 · 历代服饰 | `1,407` / `1,760` / `57` | 支持真实色卡与单品筛选，覆盖日常穿搭、动画造型与历代传统服饰 |
 | **环境与物件** | 场景 · 光影 · 道具 · 家具 | `64` / `50` / `32` / `41` | 机位/视角可选，补全构图背景、布光氛围与手持/陈设细节 |
+| **本分支新增** | 摄影与运镜 | `110` | 取景/机位/相机/焦距/光圈/布光/调色/纹理/风格/艺术家 10 类，可当「画面语言」参考 |
+| **本分支新增** | 原创服装集 | `39` 套 | 设计板 + 试穿图 + 分栏提示词（上装/下装/鞋履/配饰/材质），按作者与风格公式筛选 |
+
+> 上表条数取自默认部署（本地 AList + 官方 CDN）；接入自己的素材源后按实际目录计算，右上角「数据源」面板会显示每个库的来源与快照时间。
 
 ---
 
@@ -254,7 +277,7 @@ curl -s http://<host>:8787/mcp -H 'content-type: application/json' -d '{
 | :--- | :--- | :--- |
 | **云端 API Key** | 开箱即用，支持最新多图编辑模型 | 支持 OpenAI（`gpt-image-2.5` / `1`）、Gemini（`gemini-nano-banana-2.1` / `3.1`）、豆包 Seedream `5.5 / 5.0`，内置 **xAI Grok / FLUX.2 / Qwen-Image / Gemini 中转 / 本机网关** 5 组一键预设；自定义中转支持 `http` / `https` 任意端口直连或代理转发。 |
 | **本机引擎** | 隐私优先、零 API 费用 | 直连本机 **ComfyUI** 或 **stable-diffusion.cpp**（`sd-server`），图片不出本机；随仓附带默认图生图、**深度图 ControlNet** 与 **Qwen-Image-Edit 三参考图** API 工作流模板。[配置说明 →](docs/local-engines.md) |
-| **AI 智能体（MCP）** | 交给 Codex / Claude 等智能体自动挑图 | 仓库内置只读 stdio MCP 服务与选图 Skill，智能体可自主检索 12 个图库、挑选精确机位并组装带图链的提示词。[MCP 接入文档 →](mcp/README.md) |
+| **AI 智能体（MCP）** | 交给 Codex / Claude 等智能体自动挑图 | 部署实例自带只读 HTTP MCP（`POST /mcp`），仓库也保留了上游的 stdio MCP 与选图 Skill；智能体可自主检索全部图库、挑精确机位并组装带图链的提示词。[HTTP MCP 说明 →](#mcp-服务给-agent-用) · [stdio MCP →](mcp/README.md) |
 
 ```sh
 # 10 秒接入本地 MCP（以 Codex 为例）
@@ -324,6 +347,8 @@ npm test
 代码、界面文案与构建脚本采用 [MIT](LICENSE) 许可：自部署、二次开发、打包客户端或商业运营均欢迎，**唯一条件是不要使用 PoseWear 名称、不要冒充官方项目并注明来源**。
 
 图片素材的版权与代码许可独立——下表部分上游图库不允许商用或再分发，商用前请自行向原作者确认授权，后果自负。
+
+本分支新增的两库（摄影与运镜、原创服装集）分别来自 wangweihong 与 ChiHAL / SQZKaicho，提示词版权归原作者；`data/style-overrides.json` 是对上游留空字段的补标，随代码一并按 MIT 提供。
 
 | 素材库 | 来源与授权说明 |
 | :--- | :--- |
