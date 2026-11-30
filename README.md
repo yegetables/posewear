@@ -92,6 +92,39 @@ POSEWEAR_BIND=0.0.0.0 npm start
 
 `test/.env.public` 是「与原版一致、全在线」的模板；`test/.env.production` 是本项目作者自用的示例（含 AList 与内网地址），**不要直接用于公开部署**。
 
+### MCP 服务（给 agent 用）
+
+任何部署实例都自带一个 **Streamable HTTP** 的 MCP 端点：`POST /mcp`。把它加到任意支持 http 传输的 MCP 客户端即可让 agent 直接检索素材、拼提示词。
+
+```json
+{
+  "mcpServers": {
+    "posewear": { "type": "http", "url": "http://<host>:8787/mcp" }
+  }
+}
+```
+
+提供的工具（全部只读，不含生图调用）：
+
+| 工具 | 作用 |
+| --- | --- |
+| `list_libraries` | 列出所有库、条数与来源（`local` / `cdn`） |
+| `search_items` | 按关键词 + 字段筛选搜索，返回标题、标签、缩略图/原图绝对地址 |
+| `get_item` | 取单条完整信息：中英文提示词、分类、全部角度、服装分栏 |
+| `list_filters` | 列出某库可用的筛选键与取值分布，便于构造精确查询 |
+| `build_brief` | 把人物/服装/姿势/表情/发型/场景/画面语言拼成可直接使用的参考简报（含图片顺序） |
+
+示例：
+
+```bash
+curl -s http://<host>:8787/mcp -H 'content-type: application/json' -d '{
+  "jsonrpc":"2.0","id":1,"method":"tools/call",
+  "params":{"name":"search_items","arguments":{"library":"portraits","filters":{"st":"空气刘海"},"limit":3}}
+}'
+```
+
+18+ 条目与界面一致，默认从 API 结果里过滤。若站点在反向代理后面，设置 `POSEWEAR_PUBLIC_URL`（例如 `https://pose.example.com`），返回的图片地址会用它做前缀。
+
 ### 素材来源与致谢
 
 站内素材与数据结构来自下列项目，版权归各自作者：
