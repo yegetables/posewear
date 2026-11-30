@@ -8,6 +8,7 @@ import { onRequest } from '../functions/api/proxy.js';
 import { localEngine, localRequest } from './local-engine.mjs';
 import { lanCatalogNames, lanCatalogText, lanImage, lanThumb } from './lan-data.mjs';
 import { updateReport } from './updates.mjs';
+import { createMcp } from './mcp.mjs';
 const engine = localEngine(process.env);
 
 const root = fileURLToPath(new URL('../src/', import.meta.url));
@@ -20,6 +21,37 @@ const port = Number(process.env.PORT || 8787);
 const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml',
   '.png':'image/png','.webmanifest':'application/manifest+json','.json':'application/json'};
 const catalogs = catalogNames;
+const LIB_LABELS = { poses:'姿势库', depths:'深度姿势', costumes:'服装库', outfits:'服装集', anime:'动画服装',
+  portraits:'人像库', expressions:'表情库', hair:'发型库', dynasties:'历代服饰', scenes:'场景库',
+  lights:'光影库', props:'道具库', furniture:'家具库', cinematics:'摄影与运镜' };
+async function catalogItems(name) {
+  // Upstream catalogs are bare JSON arrays; the LAN converters wrap them as {items}.
+  const asItems = text => {
+    if (!text) return null;
+    const parsed = JSON.parse(text);
+    return Array.isArray(parsed) ? parsed : parsed.items || [];
+  };
+  let items = null;
+  const lan = await lanCatalogText(name).catch(() => null);
+  if (lan) { try { items = asItems(lan); } catch {} }
+  if (!items) {
+    const { data } = await publishedSnapshot();
+    try { items = asItems(data.get(name)); } catch { items = null; }
+  }
+  // 18+ entries are hidden by the UI; keep the same rule for API consumers.
+  return (items || []).filter(item => item && !item.a);
+}
+const mcp = createMcp({
+  version: '1.0.0',
+  loadLibraries: async () => {
+    const lan = new Set(lanCatalogNames());
+    const names = [...new Set([...catalogs, ...lan])];
+    return Promise.all(names.map(async name => {
+      const items = await catalogItems(name).catch(() => []);
+      return { id: name, label: LIB_LABELS[name] || name, count: items.length, source: lan.has(name) ? 'local' : 'cdn', items };
+    }));
+  },
+});
 const servable = new Set([...catalogs, ...lanCatalogNames()]);
 let snapshot;
 const statNames = {poses:'pose',depths:'depth',costumes:'cos',anime:'ani',portraits:'por',expressions:'exp',
@@ -76,6 +108,7 @@ const server = http.createServer(async (req,res) => {
     const allowedHosts = ['127.0.0.1:'+currentPort,'localhost:'+currentPort, ...extraHosts];
     if (!anyHost && !allowedHosts.includes(req.headers.host)) return res.writeHead(400).end();
     const u = new URL(req.url, 'http://'+req.headers.host);
+    if (u.pathname === '/mcp') { await mcp.fetch(req, res); return; }
     if (u.pathname.startsWith('/api/local/')) {
       const controller = new AbortController();
       res.once('close',()=>{ if(!res.writableEnded) controller.abort(); });
